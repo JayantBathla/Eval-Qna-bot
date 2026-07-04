@@ -1,0 +1,30 @@
+# Delete Workspace
+
+This document explains how to permanently delete a Notion workspace, the consequences of deletion, subscription considerations, and the steps required to confirm workspace deletion.
+
+-- DELETE A WORKSPACE --
+Delete a workspace
+In this help doc
+Deleting a workspace is a permanent action. Read on to understand how to delete a workspace and what happens afterwards 🗑️
+What happens when you delete a workspace
+Once a workspace is deleted:
+
+This action is permanent.
+
+All of the content inside of it will be deleted. You won’t be able to access your content — even your private pages. You might want to export any data that you want to keep after you delete the workspace.
+
+The deleted workspace will be deleted for everyone in it. This means all users who were part of a workspace before it was deleted will no longer have access to that workspace or any content inside that workspace.
+
+You'll be returned to another workspace you belong to, or the sign up page for Notion if you don't belong to any others.
+
+
+Deleting a workspace does not cancel a subscription. To cancel your subscription, downgrade your plan before deleting.
+
+Delete a workspace
+To delete a workspace:
+
+Go to Settings in your sidebar.
+
+Under Workspace, select General.
+
+Scroll down to Danger zone and select Delete entire workspace. You'll be asked to type the name of your workspace to confirm you want to proceed.

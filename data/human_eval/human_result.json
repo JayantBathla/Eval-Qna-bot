@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q005",
+    "model": "gpt",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q005",
+    "model": "groq",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q010",
+    "model": "gpt",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q010",
+    "model": "groq",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q022",
+    "model": "gpt",
+    "correctness": 0,
+    "faithfulness": 0,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q022",
+    "model": "groq",
+    "correctness": 0,
+    "faithfulness": 0,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q023",
+    "model": "gpt",
+    "correctness": 0,
+    "faithfulness": 0,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q023",
+    "model": "groq",
+    "correctness": 0,
+    "faithfulness": 1,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q027",
+    "model": "gpt",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q027",
+    "model": "groq",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q029",
+    "model": "gpt",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q029",
+    "model": "groq",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q034",
+    "model": "gpt",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q034",
+    "model": "groq",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q036",
+    "model": "gpt",
+    "correctness": 0,
+    "faithfulness": 0,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q036",
+    "model": "groq",
+    "correctness": 0,
+    "faithfulness": 0,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q042",
+    "model": "gpt",
+    "correctness": 0,
+    "faithfulness": 0,
+    "completeness": 0,
+    "overall_score": 0
+  },
+  {
+    "id": "q042",
+    "model": "groq",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q048",
+    "model": "gpt",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  },
+  {
+    "id": "q048",
+    "model": "groq",
+    "correctness": 1,
+    "faithfulness": 1,
+    "completeness": 1,
+    "overall_score": 1
+  }
+]

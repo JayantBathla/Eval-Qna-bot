@@ -1,0 +1,485 @@
+<title>Notion Eval Harness — Product Case Study</title>
+<style>
+  :root{
+    --ink:#191C22;
+    --ink-soft:#2A2E37;
+    --paper:#F8F8F5;
+    --card:#FFFFFF;
+    --graphite:#565C68;
+    --graphite-soft:#7B818C;
+    --rule:#E3E2DB;
+    --rule-strong:#CFCEC5;
+    --signal:#B67A0E;      /* gold — the "winning readout" accent */
+    --signal-soft:#F0E4C9;
+    --gpt:#8A909C;         /* comparison series */
+    --good:#3F7D53;
+    --warn:#B0632A;
+    --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;}
+  .page{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:940px;margin:0 auto;padding:0 28px;}
+  .narrow{max-width:680px;}
+
+  /* ---------- type ---------- */
+  h1,h2,h3{font-weight:800;letter-spacing:-0.02em;text-wrap:balance;line-height:1.12;margin:0;}
+  h2{font-size:1.9rem;margin:0 0 .2em;}
+  h3{font-size:1.18rem;letter-spacing:-0.01em;}
+  p{margin:0 0 1.05em;color:var(--graphite);}
+  p strong{color:var(--ink);font-weight:650;}
+  .lead{font-size:1.16rem;color:var(--ink-soft);line-height:1.55;}
+  .eyebrow{
+    font-family:var(--mono);font-size:.72rem;font-weight:600;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--signal);
+    margin:0 0 1.1rem;display:block;
+  }
+  .kicker{
+    font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--graphite-soft);
+  }
+  .mono{font-family:var(--mono);}
+  .num{font-variant-numeric:tabular-nums;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:var(--ink);color:#EDEDE7;
+    background-image:
+      linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:34px 34px;
+    border-bottom:3px solid var(--signal);
+  }
+  .hero .wrap{padding-top:78px;padding-bottom:64px;}
+  .hero .eyebrow{color:var(--signal);}
+  .hero h1{font-size:3.05rem;color:#FBFBF6;max-width:16ch;}
+  .hero .lead{color:#B9BCC4;max-width:60ch;margin-top:1.1rem;}
+  .hero .meta{
+    font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;
+    color:#7E838F;margin-top:1.6rem;display:flex;gap:1.4rem;flex-wrap:wrap;
+  }
+  .hero .meta span{white-space:nowrap;}
+
+  /* ---------- stat strip ---------- */
+  .stripwrap{background:var(--ink-soft);border-bottom:1px solid #000;}
+  .strip{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    max-width:940px;margin:0 auto;
+  }
+  .strip .cell{
+    padding:22px 24px;border-left:1px solid rgba(255,255,255,.09);
+  }
+  .strip .cell:first-child{border-left:none;}
+  .strip .v{font-family:var(--mono);font-size:1.85rem;font-weight:600;color:#FBFBF6;font-variant-numeric:tabular-nums;line-height:1;}
+  .strip .v .up{color:var(--signal);font-size:1.1rem;}
+  .strip .l{font-family:var(--mono);font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:#8B909B;margin-top:.55rem;}
+
+  /* ---------- sections ---------- */
+  section{padding:62px 0;border-bottom:1px solid var(--rule);}
+  .secnum{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;color:var(--signal);text-transform:uppercase;display:block;margin-bottom:.7rem;}
+
+  /* ---------- pipeline ---------- */
+  .pipe{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px;
+  }
+  .step{
+    background:var(--card);border:1px solid var(--rule);border-radius:10px;
+    padding:18px 18px 20px;position:relative;
+  }
+  .step .n{font-family:var(--mono);font-size:.7rem;color:var(--signal);letter-spacing:.1em;}
+  .step h3{margin:.5rem 0 .35rem;font-size:1.02rem;}
+  .step p{font-size:.92rem;margin:0;line-height:1.5;}
+  .step .tag{font-family:var(--mono);font-size:.68rem;color:var(--graphite-soft);margin-top:.7rem;display:block;}
+
+  /* ---------- metric defs ---------- */
+  .defs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;}
+  .def{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px 18px;}
+  .def .h{display:flex;align-items:baseline;gap:.6rem;}
+  .def .h b{font-size:1rem;color:var(--ink);}
+  .def .h .m{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--signal);}
+  .def p{font-size:.9rem;margin:.4rem 0 0;line-height:1.5;}
+
+  /* ---------- chart ---------- */
+  .chartcard{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:26px 26px 20px;margin-top:26px;}
+  .chartcard .ct{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .chartcard h3{font-size:1.05rem;}
+  .legend{display:flex;gap:18px;font-family:var(--mono);font-size:.72rem;color:var(--graphite);}
+  .legend i{display:inline-block;width:22px;height:3px;border-radius:2px;margin-right:7px;vertical-align:middle;}
+  .chartsvg{width:100%;height:auto;display:block;margin-top:8px;}
+
+  /* ---------- change log ---------- */
+  .changelog{margin-top:16px;border:1px solid var(--rule);border-radius:12px;background:var(--card);overflow:hidden;}
+  .clhead{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--graphite-soft);padding:14px 20px 0;}
+  .crow{display:grid;grid-template-columns:132px 1fr 116px;gap:18px;align-items:center;padding:15px 20px;border-top:1px solid var(--rule);}
+  .crow:first-of-type{border-top:none;}
+  .crow .rl{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;}
+  .crow .rl small{display:block;color:var(--graphite-soft);letter-spacing:.05em;margin-top:3px;font-size:.64rem;font-weight:400;}
+  .crow .cd{font-size:.92rem;color:var(--graphite);line-height:1.45;}
+  .crow .cd b{color:var(--ink);font-weight:650;}
+  .crow .dl{font-family:var(--mono);font-size:.82rem;text-align:right;font-variant-numeric:tabular-nums;color:var(--graphite-soft);line-height:1.4;}
+  .crow .dl .g{color:var(--good);font-weight:700;display:block;}
+  .crow .dl .s{color:var(--ink);font-weight:600;}
+  @media(max-width:720px){.crow{grid-template-columns:1fr;gap:7px;}.crow .dl{text-align:left;}.crow .dl .g{display:inline;margin-right:8px;}}
+
+  /* ---------- table ---------- */
+  .tablewrap{overflow-x:auto;margin-top:26px;border:1px solid var(--rule);border-radius:12px;background:var(--card);}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-variant-numeric:tabular-nums;}
+  thead th{
+    font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--graphite-soft);text-align:right;padding:16px 18px;border-bottom:1px solid var(--rule-strong);font-weight:600;
+  }
+  thead th:first-child{text-align:left;}
+  tbody td{padding:15px 18px;text-align:right;font-family:var(--mono);font-size:.95rem;color:var(--ink);border-bottom:1px solid var(--rule);}
+  tbody td:first-child{text-align:left;font-family:var(--sans);font-weight:650;}
+  tbody tr:last-child td{border-bottom:none;}
+  .winrow{background:linear-gradient(90deg,rgba(182,122,14,.06),rgba(182,122,14,0));}
+  .win{color:var(--signal);font-weight:700;}
+  .pill{display:inline-block;font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--signal-soft);color:#7A5106;margin-left:8px;vertical-align:middle;}
+
+  /* ---------- callout ---------- */
+  .callout{
+    border-left:3px solid var(--signal);background:#FCF8EE;
+    padding:20px 24px;border-radius:0 10px 10px 0;margin:26px 0 0;
+  }
+  .callout p{margin:0;color:var(--ink-soft);}
+  .callout .k{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--signal);display:block;margin-bottom:.5rem;}
+
+  /* ---------- learning cards ---------- */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px;}
+  .lcard{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:22px 22px;}
+  .lcard .tag{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--warn);display:block;margin-bottom:.6rem;}
+  .lcard.good .tag{color:var(--good);}
+  .lcard h3{font-size:1.05rem;margin-bottom:.4rem;}
+  .lcard p{font-size:.94rem;margin:0;line-height:1.52;}
+
+  /* ---------- takeaways ---------- */
+  .takes{list-style:none;padding:0;margin:24px 0 0;counter-reset:t;}
+  .takes li{
+    position:relative;padding:16px 0 16px 52px;border-top:1px solid var(--rule);counter-increment:t;
+  }
+  .takes li:before{
+    content:counter(t,decimal-leading-zero);position:absolute;left:0;top:16px;
+    font-family:var(--mono);font-size:.8rem;color:var(--signal);font-weight:600;letter-spacing:.05em;
+  }
+  .takes li b{color:var(--ink);}
+  .takes li span{color:var(--graphite);}
+
+  footer{padding:40px 0 60px;}
+  footer p{font-family:var(--mono);font-size:.74rem;color:var(--graphite-soft);letter-spacing:.04em;text-align:center;margin:0;}
+
+  a{color:var(--signal);text-decoration:none;border-bottom:1px solid var(--signal-soft);}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--signal);outline-offset:2px;}
+
+  @media(max-width:720px){
+    .hero h1{font-size:2.2rem;}
+    .strip{grid-template-columns:1fr 1fr;}
+    .strip .cell:nth-child(3){border-left:none;}
+    .pipe,.defs,.cards{grid-template-columns:1fr;}
+    section{padding:48px 0;}
+    body{font-size:16px;}
+  }
+</style>
+
+<div class="page">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Product Case Study · AI Evaluation</span>
+      <h1>How good is “good enough” for an AI help bot?</h1>
+      <p class="lead">I built a measurement rig that grades AI answers to real Notion help questions — so “this feels better” could become “this is 22 points more accurate, at zero cost.”</p>
+      <div class="meta">
+        <span>ROLE · Solo build (PM + hands-on)</span>
+        <span>STACK · Python · RAG · LLM-as-judge</span>
+        <span>SCOPE · 5-day project</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- STAT STRIP -->
+  <div class="stripwrap">
+    <div class="strip">
+      <div class="cell"><div class="v num">50</div><div class="l">Graded test questions</div></div>
+      <div class="cell"><div class="v num">3</div><div class="l">Full eval runs</div></div>
+      <div class="cell"><div class="v num"><span class="up">+</span>22<span class="up">pts</span></div><div class="l">Accuracy gained by iterating</div></div>
+      <div class="cell"><div class="v num">90<span class="up">%</span></div><div class="l">Judge ↔ human agreement</div></div>
+    </div>
+  </div>
+
+  <!-- PROBLEM -->
+  <section>
+    <div class="wrap narrow">
+      <span class="secnum">01 — The problem</span>
+      <h2>You can’t improve what you can’t measure</h2>
+      <p>Imagine a support chatbot that answers questions from Notion’s help articles. It’s easy to build one. The hard part is answering a deceptively simple question: <strong>is it actually giving good answers?</strong></p>
+      <p>Most teams eyeball a handful of replies, decide it “seems fine,” and ship. That falls apart the moment you change something — a new model, a tweaked prompt — because you have no way to know if you made things better or quietly broke them.</p>
+      <p><strong>My goal:</strong> build the scoreboard first. A repeatable test that any version of the bot has to pass, so every decision — which model, which prompt — could be settled with a number instead of a hunch.</p>
+    </div>
+  </section>
+
+  <!-- WHAT I BUILT -->
+  <section>
+    <div class="wrap">
+      <span class="secnum">02 — What I built</span>
+      <h2 class="narrow">An assembly line for grading answers</h2>
+      <p class="lead narrow" style="margin-bottom:6px;">The bot reads real Notion help docs, answers a fixed set of questions, and a second AI grades every answer against a “correct” reference — automatically.</p>
+      <div class="pipe">
+        <div class="step">
+          <span class="n">STAGE 1</span>
+          <h3>The knowledge base</h3>
+          <p>9 real Notion help-center articles — sharing, databases, permissions, exports — as the bot’s only source of truth.</p>
+          <span class="tag">~220 KB of source text</span>
+        </div>
+        <div class="step">
+          <span class="n">STAGE 2</span>
+          <h3>The exam</h3>
+          <p>50 questions I wrote by hand, each with a model “correct answer” and tags for difficulty and type.</p>
+          <span class="tag">easy → adversarial · 6 categories</span>
+        </div>
+        <div class="step">
+          <span class="n">STAGE 3</span>
+          <h3>Retrieval (RAG)</h3>
+          <p>For each question, the system finds the 5 most relevant snippets from the docs and hands them to the model to answer from.</p>
+          <span class="tag">local embeddings · Chroma DB</span>
+        </div>
+        <div class="step">
+          <span class="n">STAGE 4</span>
+          <h3>The contestants</h3>
+          <p>The same questions run through different AI models under identical conditions, so it’s a fair head-to-head.</p>
+          <span class="tag">GPT-4o-mini · Llama-3.3-70B</span>
+        </div>
+        <div class="step">
+          <span class="n">STAGE 5</span>
+          <h3>The AI judge</h3>
+          <p>A second model grades each answer on 4 dimensions against the reference — the part that makes this scale.</p>
+          <span class="tag">LLM-as-judge · JSON verdicts</span>
+        </div>
+        <div class="step">
+          <span class="n">STAGE 6</span>
+          <h3>The scoreboard</h3>
+          <p>Everything rolls up into accuracy, cost and speed per model, viewable in a dashboard.</p>
+          <span class="tag">Streamlit · per-run snapshots</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT I MEASURED -->
+  <section>
+    <div class="wrap">
+      <span class="secnum">03 — What “good” means</span>
+      <h2 class="narrow">Four ways an answer can be right (or wrong)</h2>
+      <p class="narrow">A single thumbs-up hides too much. So the judge scores every answer on four separate things — because an answer can be technically true yet unhelpful, or well-written yet made up.</p>
+      <div class="defs">
+        <div class="def">
+          <div class="h"><b>Correctness</b><span class="m">same meaning?</span></div>
+          <p>Does the answer say the same thing as the reference, even if worded differently?</p>
+        </div>
+        <div class="def">
+          <div class="h"><b>Faithfulness</b><span class="m">no hallucination?</span></div>
+          <p>Is every claim actually backed by the retrieved docs — or did the model invent it?</p>
+        </div>
+        <div class="def">
+          <div class="h"><b>Completeness</b><span class="m">nothing missing?</span></div>
+          <p>Did it include the important steps, or leave out something the user needs?</p>
+        </div>
+        <div class="def">
+          <div class="h"><b>Overall</b><span class="m">strict pass/fail</span></div>
+          <p>Only counts as a win if it’s correct, faithful <em>and</em> complete. This is the headline score.</p>
+        </div>
+      </div>
+      <div class="callout">
+        <span class="k">The trust problem</span>
+        <p>Using an AI to grade an AI only works if the grader is trustworthy. So I hand-graded 20 answers myself and compared. The judge matched me <strong>100% on correctness, 90% on completeness, 90% overall</strong> — close enough to trust at scale, with <strong>faithfulness (85%)</strong> the one dimension where it was slightly too generous.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINDINGS -->
+  <section>
+    <div class="wrap">
+      <span class="secnum">04 — What I found</span>
+      <h2 class="narrow">Measuring turned guesses into gains</h2>
+      <p class="narrow">I changed <strong>one thing at a time</strong> across three runs and re-measured each — so I could tell exactly which lever moved the score, not just that something did. Giving the model more source text was the big win; sharpening the prompt added the polish.</p>
+
+      <div class="chartcard">
+        <div class="ct">
+          <h3>Overall accuracy climbed with every iteration</h3>
+          <div class="legend">
+            <span><i style="background:var(--gpt)"></i>GPT-4o-mini</span>
+            <span><i style="background:var(--signal)"></i>Llama-3.3-70B</span>
+          </div>
+        </div>
+        <svg class="chartsvg" viewBox="0 0 560 300" role="img" aria-label="Line chart: overall accuracy across three runs. GPT rose 60 to 76 to 82 percent. Llama rose 68 to 82 to 86 percent.">
+          <!-- gridlines -->
+          <g font-family="ui-monospace,monospace" font-size="11" fill="#A6ABB4">
+            <line x1="70" y1="30"  x2="530" y2="30"  stroke="#EDECE4"/>
+            <line x1="70" y1="85"  x2="530" y2="85"  stroke="#EDECE4"/>
+            <line x1="70" y1="140" x2="530" y2="140" stroke="#EDECE4"/>
+            <line x1="70" y1="195" x2="530" y2="195" stroke="#EDECE4"/>
+            <line x1="70" y1="250" x2="530" y2="250" stroke="#D9D8CF"/>
+            <text x="58" y="34"  text-anchor="end">90%</text>
+            <text x="58" y="89"  text-anchor="end">80%</text>
+            <text x="58" y="144" text-anchor="end">70%</text>
+            <text x="58" y="199" text-anchor="end">60%</text>
+            <text x="58" y="254" text-anchor="end">50%</text>
+          </g>
+          <!-- x labels -->
+          <g font-family="ui-monospace,monospace" font-size="11" fill="#7B818C" text-anchor="middle">
+            <text x="110" y="275">RUN 1</text>
+            <text x="285" y="275">RUN 2</text>
+            <text x="460" y="275">RUN 3</text>
+            <text x="110" y="291" fill="#B7BBC2" font-size="9">Jun 29</text>
+            <text x="285" y="291" fill="#B7BBC2" font-size="9">Jun 30</text>
+            <text x="460" y="291" fill="#B7BBC2" font-size="9">Jun 30</text>
+          </g>
+          <!-- GPT line -->
+          <polyline fill="none" stroke="#8A909C" stroke-width="2.5" points="110,195 285,107 460,74"/>
+          <g fill="#8A909C">
+            <circle cx="110" cy="195" r="4.5"/><circle cx="285" cy="107" r="4.5"/><circle cx="460" cy="74" r="4.5"/>
+          </g>
+          <g font-family="ui-monospace,monospace" font-size="11" fill="#6C727D" text-anchor="middle">
+            <text x="110" y="184">60</text><text x="285" y="96">76</text>
+          </g>
+          <!-- Llama line -->
+          <polyline fill="none" stroke="#B67A0E" stroke-width="3" points="110,151 285,74 460,52"/>
+          <g fill="#B67A0E">
+            <circle cx="110" cy="151" r="5"/><circle cx="285" cy="74" r="5"/><circle cx="460" cy="52" r="6"/>
+          </g>
+          <g font-family="ui-monospace,monospace" font-size="12" font-weight="700" fill="#B67A0E">
+            <text x="122" y="146">68</text>
+            <text x="475" y="49">86%</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="changelog">
+        <div class="clhead">One change per run · GPT / Llama overall accuracy</div>
+        <div class="crow">
+          <div class="rl">Run 1<small>Baseline · Jun 29</small></div>
+          <div class="cd">Original prompt, retrieve the <b>top-3</b> most relevant chunks per question.</div>
+          <div class="dl"><span class="s">60 / 68</span></div>
+        </div>
+        <div class="crow">
+          <div class="rl">Run 2<small>More context · Jun 30</small></div>
+          <div class="cd">Only change: retrieval widened from <b>top-3 → top-5</b> chunks. The single biggest lever.</div>
+          <div class="dl"><span class="g">+16 / +14</span><span class="s">76 / 82</span></div>
+        </div>
+        <div class="crow">
+          <div class="rl">Run 3<small>Sharper prompt · Jun 30</small></div>
+          <div class="cd">Only change: <b>rewrote the prompt</b> — strict grounding, force “I don’t know”, keep exact button names.</div>
+          <div class="dl"><span class="g">+6 / +4</span><span class="s">82 / 86</span></div>
+        </div>
+      </div>
+
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model (final run)</th>
+              <th>Overall</th>
+              <th>Correct</th>
+              <th>Faithful</th>
+              <th>Complete</th>
+              <th>Cost / run</th>
+              <th>Speed (p50)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="winrow">
+              <td>Llama-3.3-70B <span class="pill">best value</span></td>
+              <td>86%</td>
+              <td>92%</td>
+              <td>96%</td>
+              <td>86%</td>
+              <td class="win">$0.00</td>
+              <td class="win">0.69s</td>
+            </tr>
+            <tr>
+              <td>GPT-4o-mini</td>
+              <td>82%</td>
+              <td>86%</td>
+              <td>88%</td>
+              <td>82%</td>
+              <td>$0.009</td>
+              <td>1.60s</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <span class="k">The real result — read carefully</span>
+        <p>On quality the two models were <strong>effectively tied</strong>: the 4-point overall gap is just 2 questions out of 50 — inside the margin of error. Where the free model won <strong>decisively</strong> was cost and speed — <strong>zero marginal cost and ~2× faster</strong>. So the honest call isn’t “Groq is smarter,” it’s “Groq matches GPT’s quality for free and twice as fast.” That’s still enough to change the decision — and I’d never have known without a scoreboard.</p>
+      </div>
+
+      <div class="callout">
+        <span class="k">Field note · when the score misleads (Q45)</span>
+        <p>Digging into those 2 questions showed <em>why</em> the gap is noise, not skill. Asked whether a <strong>Free-plan</strong> user can include subpages in a PDF export, the retrieved docs only mentioned Business and Enterprise. <strong>GPT answered “I don’t know”</strong> — obeying the rule to answer only from the context. <strong>Groq inferred</strong> “so, not on Free” and scored the point. Groq guessed right this time — but the same willingness to guess is exactly what makes it riskier when a guess would be wrong. For a support bot, a confident wrong answer costs a user more than an honest “I don’t know,” so the raw score can quietly reward the more dangerous behavior. <strong>The metric ranks; product judgment decides.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEARNINGS -->
+  <section>
+    <div class="wrap">
+      <span class="secnum">05 — What I got wrong &amp; learned</span>
+      <h2 class="narrow">The mistakes were the most useful part</h2>
+      <div class="cards">
+        <div class="lcard">
+          <span class="tag">Mistake → fix</span>
+          <h3>I planned for three models. Reality gave me two.</h3>
+          <p>Gemini was in the plan, but its free tier kept hitting rate limits mid-run and poisoning results. I cut it rather than report shaky data — a real lesson in scoping around vendor constraints, not wishlists.</p>
+        </div>
+        <div class="lcard">
+          <span class="tag">Assumption → checked</span>
+          <h3>I almost trusted the AI judge blindly.</h3>
+          <p>An auto-grader is only as good as its agreement with humans. Hand-grading 20 answers surfaced that it over-credits “faithfulness” — so I know exactly which score to read with caution.</p>
+        </div>
+        <div class="lcard good">
+          <span class="tag">What worked</span>
+          <h3>Hard questions earned their keep.</h3>
+          <p>I deliberately included “unanswerable” and adversarial questions to test whether the bot would admit “I don’t know” instead of confidently making things up. That’s where cheap demos fall over.</p>
+        </div>
+        <div class="lcard good">
+          <span class="tag">What worked</span>
+          <h3>Every run is a timestamped snapshot.</h3>
+          <p>Results are never overwritten, so I can prove a change helped by comparing Run 2 to Run 1 — the difference between an anecdote and evidence.</p>
+        </div>
+      </div>
+      <div class="callout">
+        <span class="k">What I’d measure next</span>
+        <p>This setup makes a confident <em>relative</em> call, not a certified absolute score — and the next iterations write themselves: a <strong>held-out question set</strong> so prompt tuning can’t overfit the test; a <strong>second, independent judge</strong> to cross-check (today’s judge shares a model family with one contestant); and a <strong>retrieval hit-rate</strong> metric to separate “found the right doc” from “used it well.” Each is a known gap I’d close, not a surprise — which is exactly what a scoreboard is for.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PM TAKEAWAYS -->
+  <section>
+    <div class="wrap narrow">
+      <span class="secnum">06 — Why it matters for product</span>
+      <h2>The PM takeaways</h2>
+      <ol class="takes">
+        <li><b>Define “good” before you build.</b> <span>Splitting quality into correctness, faithfulness and completeness turned a vague goal into shippable criteria.</span></li>
+        <li><b>Instrument the decision, then decide.</b> <span>The free model only won because there was a scoreboard to reveal it. Measurement changed the roadmap.</span></li>
+        <li><b>Distrust your own tools productively.</b> <span>Validating the judge against humans is the same discipline as sanity-checking an analytics pipeline before trusting the dashboard.</span></li>
+        <li><b>Cut scope to protect signal.</b> <span>Dropping an unreliable model kept the comparison honest. Fewer clean data points beat more noisy ones.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>NOTION EVAL HARNESS · PYTHON · RAG · LLM-AS-JUDGE · PORTFOLIO CASE STUDY</p>
+    </div>
+  </footer>
+
+</div>

@@ -1,0 +1,241 @@
+# Workspace and Teamsapce Management
+
+This document explains how to create, join, switch, leave, and manage Notion workspaces and teamspaces, including multiple accounts and mobile workspace management.
+
+
+-- CREATE - JOIN - LEAVE & DELETE WORKSPACES && TEAMSPACES
+
+When you're brand new to Notion, it's best to keep it simple and start with just one workspace. But as you start using Notion for more things, and with more groups of people, you can keep different kinds of content separate by using multiple workspaces 🏘
+Jump to FAQs
+Create a new workspace
+By default, your workspace switcher will display all the workspaces associated with your email address. To create another workspace:
+
+Open the workspace switcher at the top left of your Notion window.
+
+Choose which email account you'd like the new workspace to be associated with, and click the ••• to the right of that email address.
+
+Click Join or create workspace.
+
+If you're using your work email, you may see a list of workspaces that you can auto-join. We'll cover that just below!
+
+If you want to create a brand new workspace, scroll past the list of existing workspaces and click Create workspace.
+
+Follow the steps to set up your new workspace and you're on your way!
+
+Create new workspace
+
+Tip: Multiple workspaces come in handy to separate different kinds of work. For example, you could have one workspace for personal stuff, one for school notes, and one for keeping track of freelance projects.
+
+Join an existing workspace
+There are a couple ways to join a workspace someone else has made:
+
+An admin from that workspace adds you as a member, and you receive an email with a link to join. You'll be prompted to sign in with your email, and you'll be placed into the workspace as a paid member.
+
+If your email domain (e.g. name@domain.com) has auto-join enabled, you can use the Join or create workspace button in the workspace switcher, and you'll see a list of workspaces you can join.
+
+
+Note: If you're using Notion with a personal email address such as gmail.com or outlook.com, or a school email address such as nyu.edu, you won't be able to auto-join other workspaces.
+
+To join a workspace from another email account, use the Add another account button in the workspace switcher.
+
+Switch between workspaces
+Throughout the day, you might need to hop between different workspaces to get things done. Just click on the name of your current workspace and select the one you want to jump to from the dropdown menu. That's it!
+
+You can also access Settings from the workspace switcher.
+
+
+Tip: On desktop, you can use the shortcut ctrl + shift + # to switch workspaces, in which # corresponds to the placement of each workspace in the dropdown workspace switcher menu.
+
+Leave a workspace
+Once you leave a workspace:
+
+You’ll lose access to all of the content inside it. You might want to export any data that you want to keep after you leave the workspace.
+
+It’ll be removed from your workspace switcher.
+
+You can ask an admin to re-add you to the workspace if you want to access it again.
+
+To leave a workspace:
+
+Go to Settings in your sidebar.
+
+Under Workspace, select General.
+
+Scroll down to Danger zone and select Leave workspace.
+
+Add another email account
+By default, your workspace switcher will display all the workspaces associated with your email address. But you may prefer to use your personal email with your personal workspaces, and your work email with your team workspaces.
+
+To enable you to view all of your workspaces at once, we support logging in with multiple accounts at the same time!
+
+To add workspaces from another Notion account, open the workspace switcher at the top left of your Notion window, and click Add another account.
+
+Follow the steps to login to your other account, and you'll be taken straight to that workspace. You can also create a new account at this step.
+
+The next time you open the workspace switcher, you'll see the new account and all of its workspaces added to the dropdown.
+
+
+Tip: By adding more accounts to your workspace switcher, there's no need to log out of one account in order to log into another! This lets you keep work and life separate, while making sure that you can access any of your content across any account, on any device, completely seamlessly.
+
+Log out of an account
+You can log out of individual accounts, or log out of all your accounts at once.
+
+Open the workspace switcher at the top left of your Notion window.
+
+To log out of one account but stay logged into others, use the ••• button to the right of the account you want to log out of. Then, click Log out.
+
+To log out of all your accounts at once, use the Log out all button at the bottom of the workspace switcher.
+
+
+Note: Login tokens expire after 90 days. When you're logged out of your accounts due to token expiration, you will need to re-add any additional accounts by using the Add another account button in the workspace switcher.
+
+
+-- TEAMSPACE --
+Teamspaces help keep your content organized into specific areas. Keep your sidebar tidy by joining just the ones you need to access! Here's how 📚
+Browse teamspaces
+When you join a workspace on the Plus, Business, or Enterprise Plan, you'll automatically be added to any teamspaces that have been set as default. To see all other existing teamspaces in your workspace:
+
+In your left sidebar, click ••• More.
+
+At the top, you’ll see teamspaces that you are a part of.
+
+Below that, you’ll see all open and closed teamspaces in the workspace.
+
+
+Note: Workspaces on the Business Plan or Enterprise Plan have access to the private teamspace feature. Only members or owners of a private teamspace can invite other people, and it won’t be visible to people who are not added.
+
+Create a teamspace and become a teamspace owner
+When setting up your workspace, you may want to create an additional teamspace.
+
+Scroll to the Teamspaces label in your sidebar and click the + button to the right of the label.
+
+To duplicate an existing teamspace, click the ••• next to a teamspace and click Duplicate teamspace.
+
+
+Note: Depending on your workspace settings, this action may be restricted to workspace owners only. You can check if this is the case by going to Settings → Teamspaces.
+
+When you create a teamspace, you will become the owner of this teamspace by default. You can add additional members and owners via the teamspace's settings:
+
+Hover over the teamspace name in your sidebar.
+
+Click the ••• button and then choose the Teamspace settings option.
+
+Click Add members or search for a member or group to add them to the teamspace.
+
+Customize their role by clicking the dropdown to the right of their name.
+
+Join or leave teamspaces
+When browsing all teamspaces, you'll see a list of open and closed teamspaces in the workspace.
+
+Open teamspaces can be joined directly from this menu.
+
+Closed teamspaces will say close. Click Request next to a closed teamspace to request access.
+
+To leave a teamspace that you are currently a member of:
+
+Hover over the teamspace name in your sidebar.
+
+Click the ••• button and then choose the Leave teamspace option.
+
+Learn more about managing teamspaces here →
+
+Contents
+Browse teamspaces
+Create a teamspace and become a teamspace owner
+Join or leave teamspaces
+
+
+-- WORKSPACE-ON-MOBILE--
+Workspaces on mobile
+In this help doc
+Here's a quick tour of how Notion workspaces look and operate on your phone or tablet 📱
+Jump to FAQs
+Navigating Notion for mobile
+At the bottom of Notion for mobile, you'll see a navigation bar that is always present.
+
+Tap 🏠 on the bottom of any page to see familiar sections like Shared, Private, Favorites that match the desktop experience.
+
+Tap 🔍 to search your workspace.
+
+Tap 📥 to check your Inbox.
+
+Tap 📝 to create a new page.
+
+Teamspaces
+If you are part of a multi-member workspace, you'll see a section in the 🏠 tab of your mobile app called Teamspaces.
+
+Teamspaces are a dedicated area for every team within your organization or company, and can be customized on an individual basis. Learn more about teamspaces →
+
+Nested pages
+Tap on the toggle next to any page in the 🏠 tab of your mobile app to reveal pages nested in other pages.
+
+For database pages, you can toggle to see the different views of that database.
+
+Workspace switcher
+Tap on your current workspace's name at the top of your 🏠 tab to switch to another workspace you belong to, create a new one, join another one, or log out.
+
+Creating on Notion for mobile
+Editor tools
+While in a page, a toolbar appears above your keyboard. It contains all the options you need to add content to your page.
+
+Tap the + to see a full menu of other content block types you can add to your page. This replaces the / command functionality on desktop.
+
+From this toolbar, you can also @-mention a person or page, add a comment, insert an image, delete content, indent, select text color and highlight, and delete and duplicate a content block. Scroll horizontally to see all these options.
+
+••• menu
+The ••• menu contains additional options, including but not limited to:
+
+Choose from three different typography choices to format your page.
+
+Customize page: Toggle the visibility of backlink and page comment sections.
+
+Lock page: Turn this on to prevent edits from being made.
+
+Lock views: Turn this on to prevent others from changing properties and views.
+
+Page history: View past versions of the page going back seven days (extended for paid plans).
+
+Export: Download the page as a file. Databases get saved as CSV files, while non-database pages get saved in Markdown. You can also export either as PDF or HTML.
+
+Move to: This opens up a menu where you can choose any other workspace or page to move the current page into.
+
+Share menu
+Tap the share icon (square with upward arrow) to open this menu. From there, you can share the current page with others in a number of ways:
+
+Share page link: Tap this button at the top to open your mobile device's share sheet. You can copy the page link or directly share the URL.
+
+Share to web: Turn this on to publish your page to the web so anyone with the link can see it. Tap the dropdown menu that says Show link options for more control over permissions, duplication, and search engine indexing.
+
+Add people, groups, or emails: Tap this to invite other Notion users to the page.
+
+Everyone: Turn this on to give every member in your workspace the ability to see the page. Tap the dropdown menu to the right and choose from Full access, Can edit, Can comment, Can view or No access to assign a level of access for people in your workspace.
+
+Groups: You may also see groups that have been created in your workspace that you can assign different access levels to.
+
+Guests: You can also add users outside of your workspace directly via email. They'll join as a guest.
+
+Settings on mobile
+Notifications
+Many more Notion settings are available on desktop. We've slimmed these down for mobile to include only:
+
+Notifications options for email and mobile push.
+
+The option to set, change, and remove a permanent password.
+
+The option to change your app appearance.
+
+The option to start calendar weeks on Monday instead of Sunday.
+
+Rage Shake
+Rage Shake is a feature on Notion mobile (for Android) that allows users to report app issues by shaking their phone, triggering a notification to report a problem. To enable:
+
+Click on ••• → Help & Support and Send a message.
+
+Toggle on Shake phone to report.
+
+Trash
+Tap to see deleted pages split into two categories: all deleted pages, and sub-pages deleted off the current page you're looking at.
+
+Tap the trash icon to delete a page forever.
+
+Tap the arced arrow icon to restore a page to your workspace.

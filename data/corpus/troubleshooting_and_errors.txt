@@ -1,0 +1,348 @@
+# Troubleshooting & Errors
+
+This document explains how to troubleshoot common Notion issues, including login problems, access errors, file upload issues, application resets, network connectivity, and common error messages.
+
+--RESET-NOTION--
+Reset Notion
+
+Check our status page and X for live updates on any known issues.
+
+
+Note:
+
+Resetting your app or browser will log you out of any active Notion accounts. Make sure you have your login information handy so you can sign back in after resetting!
+
+Not seeing your menu bar? On Windows, you may have to press alt to see it appear.
+
+Resetting Notion may help resolve issues like content not displaying correctly.
+
+Reset Notion for desktop
+To reset Notion for desktop:
+
+Select View in your device’s menu bar → Force reload.
+
+Select Help in your menu bar → Troubleshooting → Reset & Erase All Local Data.
+
+Close Notion, then:
+
+On Mac: Open Finder, then select Go → Go To Folder in your menu bar. Enter /Users/<USERNAME>/Library/Application Support, then delete Notion.
+
+On Windows: In File Explorer, go to C:\Users\<USERNAME>\AppData\Roaming, then delete Notion.
+
+Download the desktop app again at https://notion.com/download.
+
+
+If you’re getting an error message when trying to delete Notion, make sure of the following:
+
+You’ve quit the Notion app completely (it’s not running in the background or system tray).
+
+There are no Notion processes running in Task Manager.
+
+Then, try deleting the app again.
+
+Reset Notion for web
+Chrome and Microsoft Edge
+Open Developer Tools using cmd + option + i for Mac, or ctrl + shift + i for Windows.
+
+With Developer Tools open, right click the refresh button in your browser.
+
+Select Empty Cache and Hard Refresh.
+
+In Developer Tools, go to Application and expand the Cookies on the left hand side.
+
+Right click on the Notion link and select Clear.
+
+Safari
+Open the Safari menu in your system menu bar, and select Preferences.
+
+In the Privacy section, select Manage Website Data.
+
+Find and select Notion, then select Remove All.
+
+Firefox
+To the left of the URL, select 🔒 → Clear Cookies and Site Data → Remove.
+
+Reset Notion for mobile
+To reset Notion for mobile, simply delete the app from your device and reinstall it. Don’t worry about losing your Notion data — it’s synced to your account!
+
+--I CAN'T LOGIN --
+I can't log in
+In this help doc
+Troubleshoot login issues and regain access to your Notion account 🔐
+
+Check our status page and X for live updates on any known issues.
+
+If you forgot your password
+If you don’t remember your Notion password, you can reset it. To do so:
+
+Go to notion.com/login in your web browser.
+
+Select Forgot password?, enter your email address, then select Send reset link.
+
+We'll send a link to your email address. Open the link to be taken to Settings in your Notion workspace, where you can set a new password.
+
+If you do not set a new password at this point, your password will simply be removed and you can log in using temporary codes.
+
+Log in again.
+
+If you lost access to your email
+If you no longer have access to the email address you used to sign up for Notion, you can update the email address on your account from your settings as long as you have a Notion password set.
+
+To update your account email:
+
+Go to Settings in your sidebar → {your name}.
+
+Under Account security, click Manage emails.
+
+Click Add email, then enter the new email address you want to use.
+
+Select Send verification code, then enter the code sent to your new email address.
+
+Next to the new email address, open the ••• menu and select Make primary.
+
+(Optional) Remove the old email address by selecting Remove.
+
+If you don’t have a Notion password set:
+
+You may be asked to verify using your old email address. If you no longer have access to that email, you won’t be able to complete the change from settings.
+
+
+Still having trouble logging in? Contact us at team@makenotion.com.
+
+--CAN'T ACCESS NOTION--
+I can’t access Notion
+If Notion is down or you’re unable to access Notion:
+
+Check our status page and X for live updates on any known issues.
+
+Try disabling any firewalls, VPNs, or privacy or security software you have on your device that may be blocking access to Notion.
+
+Check for any ISPs blocking the .so or notion.so domain.
+
+See if the issue is with your DNS. Changing your DNS to a public one like 8.8.8.8 or 1.1.1.1 might resolve the issue. You can learn more about how to do this here →
+
+Try a different browser, device, or platform. For example, if you’re using Notion’s desktop app, see if the issue persists when you use Notion in your browser.
+
+--CAN'T ACCESS MY OWN PAGE --
+I can't access my own page
+
+Check our status page and X for live updates on any known issues.
+
+If you can’t access your own Notion page and you’re prompted to request access to it:
+
+If you have multiple Notion accounts or you’ve recently changed your email, make sure you’re logged into the correct Notion account. You’ll need to be accessing the page using the account that you used to create the page.
+
+It’s possible your page has been moved or your page’s permissions have been changed by a workspace admin. Ask someone to restore your access to your page.
+
+If you get an error telling you to try again when you click to request access to the page, this could mean there’s a bug. Try accessing the document from a different browser or clear your cache and open the page again.
+
+
+Learn more
+
+I can't log in
+
+I can't access Notion
+
+--CAN'T UPLOAD OR VIEW A FILE--
+I can’t upload or view a file
+
+Check our status page and X for live updates on any known issues.
+
+When this error may occur
+When you’re uploading or trying to open an image, video, or audio in Notion, you might get the following errors:
+
+“This image couldn’t be loaded”
+
+“This audio format can’t be played on this device”
+
+“This video format can’t be played on this device”
+
+“Permission denied”
+
+This might happen for several reasons. For example, if you have lots of images on one page, you might see this error since all of the images are loading at once.
+
+What you can try to fix the error
+To fix this error:
+
+Put some images inside toggles or removing any images you don’t need.
+
+Try accessing your Notion page using incognito mode in your web browser. If the file loads, the issue is most likely with your browser. You can update your browser and clear your cache to fix the issue.
+
+Try reuploading the file.
+
+Make sure the file type is supported. If you’ve embedded a file using an external link, make sure it’s from a supported source.
+
+You might not have the right permission to view the file, or the permissions may have expired. For example, secure URLs to file uploads in Notion expire after 24 hours. Try downloading the media file to your device and reuploading to Notion to ensure it remains available.
+
+Check to see if a YouTube video contains copyrighted music, and try playing the embed in your web browser instead of the desktop app. YouTube videos with copyrighted music may not play in the desktop app.
+
+File types supported in Notion
+Notion supports the following file types:
+
+HEIC
+
+ICO
+
+JPEG
+
+JPG
+
+PNG
+
+TIF
+
+TIFF
+
+GIF
+
+SVG
+
+PDF
+
+WEBP
+
+MP3
+
+MP4 (Note that MP4 files can sometimes have video compression or other components that aren’t supported in Notion. You can try converting these files into a different file type if you’re having issues.)
+
+WAV
+
+OGG
+
+You can embed videos from YouTube, Vimeo, and other major sources.
+
+--COMMON NOTION ERRORS--
+Common Notion errors
+
+Check our status page and X for live updates on any known issues.
+
+General errors
+Some common error messages and issues you might encounter in Notion include:
+
+“Something’s not right”
+
+“Something went wrong”
+
+“Hmm… something’s not right”
+
+“There was an issue persisting your edits”
+
+“Cannot save changes”
+
+"Storage operation did not complete"
+
+“Notion is damaged”
+
+Not being able to access Notion or specific Notion pages
+
+General troubleshooting 
+The following suggestions may help resolve these errors:
+
+Allowlist the URL *.notion.com. You may need to update allow/deny rules in your organization’s network controls, like:
+
+Firewall or secure web gateway (URL/category filtering)
+
+DNS filtering / protective DNS policies
+
+Proxy allow/deny lists
+
+Security tools that block newly seen domains
+
+Log out and log back into your Notion account.
+
+Restart your device and trying again.
+
+Access Notion from a different device or browser, or from an incognito tab.
+
+Clear your local storage and cache on your browser. Here are some resources on how to clear local storage for various platforms:
+
+Chrome
+
+Edge
+
+Firefox
+
+Notion desktop app
+
+Quit and restart your browser.
+
+Reset your Notion app following the instructions here, and make sure you’re on the latest version of Notion.
+
+Make sure you’re using Notion on a supported device and platform.
+
+If you’re using a Chromebook or a ChromeOS device, these devices aren’t supported. You should use a web browser like Chrome, Firefox, Safari, or Edge or an Android or iOS mobile device to access all of Notion’s features.
+
+If your Apple mobile device is on iOS 15 or earlier, these OS versions aren’t supported. If your device supports an upgrade to iOS 16 or later, upgrade it. If your device doesn’t support iOS 16 or later, you may still be able to use Notion, but the app may not work as expected.
+
+Disable any VPNs that you may be using and try again.
+
+"Offline" or "Connect to the internet"
+When this error may occur
+
+If you see an error that says “Offline” or “Connect to the internet to get started”, it’s possible that you’ve lost your internet connection or that your network, or some privacy or security software installed on your device is blocking access to Notion.
+
+What you can try to fix the error
+
+To fix this error:
+
+Make sure you’re connected to the internet, and that your internet isn’t down or spotty.
+
+Check if you’re using a proxy, firewall, or VPN software on your computer that may be blocking access to Notion.
+
+If you’re connected to a network that belongs to a school, corporation, or organization, ask IT to unblock Notion on that network.
+
+If you’re on a personal network, try changing your DNS to 1.1.1.1 or 8.8.8.8. You can learn more about how to do this here →
+
+"Your file is over the limit"
+When this error may occur
+
+You might see an error that says “Your file is over the 5MB limit of the Free Plan”. Remember that on the Free Plan, you have a limit of 5MB for imports.
+
+What you can try to fix the error
+
+To fix this error:
+
+You can remove any imported files that you no longer need.
+
+You can upgrade to a paid plan, which will increase your import limit to 50MB.
+
+"Rate limit reached"
+When this error may occur
+
+You might see an error that says “Rate limit reached, please try again later”.
+
+This error usually occurs when you’ve exceeded the number of allowed requests to Notion’s API by trying to duplicate a large amount of content in Notion. Currently, you can duplicate up to 50,000 blocks per hour. This limit is in place to make sure all users have fair access to Notion.
+
+What you can try to fix the error
+
+To fix this error:
+
+Wait an hour and try the duplication again so that you don’t hit the limit.
+
+Make the content that you’re trying to duplicate smaller. For example, if you’re trying to duplicate a page, you can try removing parts of the page that you don’t need duplicated, or split the page up into multiple pages. Then, try the duplication again.
+
+"Request body too large"
+When this error may occur
+
+When trying to add text to your page, you might see an error that says “Request body too large”. This error, also known as an HTTP 413 error, can occur when you try to paste a lot of text (over 500kb) into a Notion page.
+
+What you can try to fix the error
+
+To fix this error, try splitting up the text you’re trying to copy and paste into smaller chunks.
+
+"Unsaved transactions"
+When this error may occur
+
+You might see an error that says “Unsaved transactions: You don’t have access to move this page to the desired location”. This could happen because:
+
+You’re trying to set up an integration or a bot on a page that you only have guest access to, or that you don’t have full access to.
+
+Your integration or bot doesn’t have access to the page you’re in.
+
+What you can try to fix the error
+
+To fix this error:
+
+Make sure that you have proper access to the page you’re in.
+
+Give your integration or bot access to the page you’re in.

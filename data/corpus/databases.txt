@@ -1,0 +1,735 @@
+# Databases
+
+This document explains how to create, manage, customize, and collaborate with Notion databases, including properties, templates, task databases, and sprints.
+
+--INTRO-TO-DATABASES--
+Intro to databases
+DatabasesPlay
+In this help doc
+Databases in Notion are collections of pages. Here, we'll introduce you to the general structure of a database, walk you through the different menus and options, and deep dive into how to open and edit pages within a database. 🗃
+Databases are one of Notion’s fundamental features. They help you manage and organize multiple pages in one place. Notion databases are unique because:
+
+Every item is its own page: Every item you enter into your database is a Notion page. Open a database item to add more information in the form of text, images, and more, as you would with any other Notion page!
+
+You can customize properties: Add properties to contextualize, label, and augment any database item with things like dates, status, and links. Learn more about database properties here →
+
+You can visualize your data in different ways: Your data isn't limited to a table. Organize your database as a list, calendar, chart, and more — whatever makes the information most useful. Learn more about views, filters, and sorts here →
+
+You can view multiple sets of data in one database. For example:
+
+You can build an all-in-one CRM database where information on contacts, companies, and deals are managed all in the same database, while also being treated as separate sources of data.
+
+Maybe your team is currently managing projects and tasks in one database, and OKRs in another. You can link the OKR database in your projects and tasks database, bring all of this data into one place so you can see all of your team’s progress side by side without jumping from one part of your workspace to another.
+
+Create a database
+To create a database in Notion, create a new page and under Get started with, select Table. You can also open an existing page and use the slash command /database.
+
+When you create a database, you can start from scratch or pull in data from another part of your workspace. If you want to create a database that’s a variation of another database that exists in your workspace, we suggest selecting an existing data source. Search for an existing database and then choose the one you'd like to use.
+
+Need inspiration or help getting started? Creating a new database will also give you the option to Build with AI and give Notion AI a prompt to use to build you a database. You’ll also be able to choose from a Suggested template.
+
+Let’s walk through some of the first steps you can take to set up a new database.
+
+Database tour
+Create a new database page: Click New page to add a new page to your database. For example, if your database is a task tracker, your first page might be the first task you want to track.
+
+Add a property: Give your database properties so you have more options for how to organize each page. A task tracking database might include a status property and a due date property.
+
+Add a new view: Views allow you to organize the information in your database in different ways. By default, your database will be displayed in Table view, but you can add as many views as you’d like.
+
+You can also use views to display data sources from across your workspace in the same database. Add a linked view of another data source, or even a view built using a new data source.
+
+Edit your view: For each view, you can edit its name, its layout, the properties that are shown or hidden in it, and more. You can also filter, sort, and group the items in your database. For example, you might want to see a task requestor in one view but not in another.
+
+Full-page vs. inline databases
+Full-page databases
+Full page databases appear just like any other page in your sidebar.
+
+You can lock a full page database so that other people can't change properties and value options by selecting ••• at the top of your database → Lock database.
+
+To turn a full page database into an inline database, drag the database into another page in the sidebar, which will turn it into a subpage. Then navigate into the page, and select ⋮⋮ → Turn into inline.
+
+Inline databases
+Controls and menus for your inline database are hidden until you hover over it.
+
+You can expand an inline database to a full page database by selecting ⤡ at the top.
+
+You can turn an inline database into a full page database by clicking ⋮⋮ and dragging it into the sidebar as a top-level page.
+
+You can Delete, Duplicate, move, or copy the link to your inline database by selecting ⋮⋮, which will appear on hover to the side.
+
+In your sidebar, your inline database will appear as a subpage of the page it's in.
+
+Duplicate a database
+You can make a copy of a database.
+
+For inline databases:
+
+Hover over the database, then select ⋮⋮.
+
+Select Duplicate. You can choose to Duplicate with content or, if you want to use the same database setup to organize other pages, Duplicate without content.
+
+For full pages:
+
+Click the ••• button in the top right.
+
+Select Duplicate. You can choose to Duplicate with content or, if you want to use the same database setup to organize other pages, Duplicate without content.
+
+Add and open database pages
+Every item in your database, whether it's a row in a table or a card on a board or calendar, is its own Notion page that you can build, format, and nest content in like any other page.
+
+
+Note: When a database contains more than 1,000 items, new pages may appear in the middle of the collection instead of at the end. This is due to the way large collections are sorted and indexed.
+
+To add database items:
+
+For all databases: Click the blue New button at the top right.
+
+For a table, list or board: Click + New at the bottom to add a new item.
+
+For a calendar: Click the + icon that appears when you hover over any day. This creates a new event on that day.
+
+For a gallery: Click the + New button in the empty card at the bottom of your gallery to add a new image frame right there.
+
+To open database items as pages:
+
+In tables, hover over your first column and click the OPEN button that appears.
+
+In lists, just click on the title of the item.
+
+In boards, calendars, and galleries, click anywhere on the card.
+
+Pages will always open in a peek preview. Click ⤡ at the top left to view in full page mode.
+
+Open database page
+In this page, you'll see all your database properties at the top. Each row is one property, with a name, type, and a value. Click on the value to edit.
+
+Click the ⋮⋮ that appears to the left of each property on hover in order to: drag it up or down, change the Property type, rename it, Duplicate or Delete it.
+
+Underneath your properties is free page space, where you can add any type of content block, including sub-pages or an inline database.
+
+Because database items are pages, any other type of content you drag into a database (like bullets or to-do items), will automatically turn into pages.
+
+Item options
+Right click on an item to reveal a list of actions. Those actions include:
+
+Delete: Deletes the item from your database.
+
+Duplicate: Creates an exact copy of the item.
+
+Copy link: Copies an anchor link to that specific item to your clipboard.
+
+Rename: Lets you rename the page in your row without opening it.
+
+Move to: Lets you move the row to another workspace or page (where it will show up as a subpage).
+
+Edit property: Brings up a menu with all your table's properties. Click the one you want and then click the new value for it.
+
+Customize database pages
+The top section of any page in a Notion database can include several things:
+
+Database subpage breakdown
+Properties provide data about the page you're looking at, like project owner, due date, tags, and more.
+
+Comments capture conversation between you and your teammates. You can use them to tag each other, ask questions, provide feedback and more. 
+
+Backlinks indicate all the pages that link to the current page so you can easily navigate between them.
+
+As with everything in Notion, you can customize the look and feel of these components. To access these options:
+
+Click the ••• at the top right of any Notion page in a database and select Customize page.
+
+Customize database page
+For properties, you can use this menu to choose which property fields you want to show at the top of the page, and how. For each one, select from:
+
+Always show: Nothing changes, you continue to see the property field.
+
+Hide when empty:  The property field will disappear from the top of your page if it has no value in it.
+
+Always hide: The property field will not show up at the top of your page.
+
+You can also access the Customize page menu by clicking the ⋮⋮ icon next to any property in the list at the top of your database page. This ⋮⋮ icon can also be clicked and dragged up or down to reorder how properties are displayed on your page.
+
+Customize database properties
+
+Tip: If you have a database with dozens of properties, hiding some properties is a great way to keep your pages clear.
+
+
+Note: When you hide properties, they get aggregated in a single menu item at the bottom of the list. You can click this to easily show any hidden properties.
+
+For backlinks, you can choose:
+
+Expanded: See all the pages that link to the current page listed in full.
+
+Show in popover: In case you don't want to see all the pages, you can choose to see just the number of backlinks. Click to open a popup displaying all the pages.
+
+Off:  Just hide all backlinks entirely.
+
+Customize backlinks
+For comments, you can choose to show them:
+
+Expanded:  Show the full conversation at the top of the page.
+
+Off: Hide comments on the page for a minimalist view.
+
+Customize database comments
+Collaborating in a database
+When using a database in a shared workspace, Notion has features in place to prevent accidental edits that could impact other teammates.
+
+"Can edit content" permission level
+Click Share at the top of a database to see and manage all users' permission levels. Learn more about sharing and permissions here →
+
+The Can edit content permission level is only found on database pages, and allows users to:
+
+Create, edit, and delete pages within the database.
+
+Edit property values for those pages.
+
+Users with Can edit content permissions in a database will not be able to:
+
+Add, edit, or remove database properties or views.
+
+Change filters or sorts.
+
+Lock or unlock the database.
+
+Can edit content screenshot
+
+Note: Users with Can edit content access will still be able to create linked databases and edit views, sorts, and filters in that linked database. Learn more about linked databases →
+
+Lock views
+Find this option in the ••• menu at the very top right of the Notion window. Switch it on to prevent anyone from changing properties and views in your database. They'll still be able to edit the data it contains.
+
+Note that anyone with editing access can toggle this lock on or off at any time. This is helpful as a quick safeguard against accidental edits in a database that you'd like many people to be able to change structurally.
+
+Database lock
+
+--DATABASE-PROPERTIES --
+Database properties
+In this help doc
+Database properties add all kinds of context to your database items, like due dates, task owners, relevant URLs, last edited timestamps, and more. Use these properties to filter, sort, and search your data 🧩
+Types of database properties
+Property
+
+Description
+
+Text
+
+Add text that can be formatted. Great for summaries, notes, and descriptions!
+
+Number
+
+Accepts numbers. These can also be formatted as currency or progress bars. Useful for tracking counts, prices, or completion.
+
+Select
+
+Choose one option from a list of tags. Useful for categorization.
+
+Status
+
+Track this item’s progress using status tags categorized by To-do, In Progress, or Complete.
+
+Multi-Select
+
+Choose one or more options from a list of tags. Useful for tagging items across multiple categories.
+
+Date
+
+Accepts a date or a date range (time optional). Useful for deadlines, especially with calendar and timeline views.
+
+Formula
+
+Perform calculations based on other properties using Notion’s formula language. Learn more here →
+
+Relation
+
+Connect databases and mention database pages. Useful for connecting items across your workspace. Learn more here →
+
+Rollup
+
+View and aggregate information about properties from relation properties. Useful for summarizing interconnected data. Learn more here →
+
+Person
+
+Tag a person or group from your Notion workspace. Useful for assigning tasks or referencing relevant team members.
+
+File
+
+Upload files and images for easy retrieval. Useful for storing documents and photos.
+
+Checkbox
+
+Use a checkbox to indicate whether a condition is true or false. Useful for lightweight task tracking.
+
+URL
+
+Accepts a link to a website and opens the link in a new tab when clicked.
+
+Email
+
+Accepts an email address and launches your mail client when clicked.
+
+Phone
+
+Accepts a phone number and prompts your device to call it when clicked.
+
+Created time
+
+Records the timestamp of an item's creation. Auto-generated and not editable.
+
+Created by
+
+Automatically records the person who created the item. Auto-generated and not editable.
+
+Last edited time
+
+Records the timestamp of an item's last edit. Auto-updated and not editable.
+
+Last edited by
+
+Records the person who edited the item last. Auto-updated and not editable.
+
+Button
+
+Automate specific actions with one click. Learn more here →
+
+ID
+
+Automatically creates a numerical ID for each item. IDs are unique and cannot be manually changed.
+
+Place
+
+Accepts a location via location services, a location name, or an address. Learn more here →
+
+
+Notion AI can save you time by autofilling certain types of database properties! Learn more here →
+
+You can apply a layout to all pages in a database so that all of your database properties can be organized how you want. Learn more here →
+
+Create a property
+To create your first property in a database, click Add property. Give your property a name, then choose a property type.
+
+To add a property to a database that already has existing properties:
+
+Select + next to the right-most property. Give your property a name, then choose a property type.
+
+In table view, click on an existing property → Insert left or Insert right depending on where you want your new property to live in your table. Give your property a name, then choose a property type.
+
+Edit properties
+To manage and edit the properties of a database, open the settings menu at the top of the database and select Edit properties.
+
+hc: db settings icon
+From here, you can:
+
+Search for a property.
+
+Create a New property.
+
+Click into specific properties to edit them. You can adjust settings that are specific to a property (for example, you can wrap a text property), duplicate a property, or delete a property.
+
+You can also edit individual properties by clicking directly into them in your database. This will open a menu where you can edit the property’s name, filter or sort by that property, run calculations, and more.
+
+Hide or show properties
+If you want specific properties to be hidden or shown in a database view:
+
+Open the settings menu at the top of the database.
+
+Select Property visibility.
+
+Select 👁️ next to a property to hide or show it.
+
+Edit property values
+Any data put into a property is called a value. The way you edit values is different for each type of property. Here are just a few examples:
+
+For Select and Multi-select properties, you'll be prompted to add tags by typing what you want and pressing enter after each. Colors are randomly assigned.
+
+You can add as many unique tags to these menus as you want.
+
+Edit tag names and colors, or delete them by clicking on the property field (i.e. the table cell), then ••• that appears to the right when you hover over any property.
+
+Reorder tags by grabbing the ⋮⋮ icon to their left and dragging.
+
+For Date properties, clicking to add data will bring up our date picker, where you can select the day relevant to the database item — maybe it's an event date or deadline.
+
+Click Remind to set a reminder in this property that will notify you on the given date and time.
+
+Switch on End date to define a range of dates in this property.
+
+Switch on Include time to choose an exact time, not just a day.
+
+Click Date format & timezone to modify these settings.
+
+Click Clear to remove any value in the date property.
+
+For Files & media properties, clicking on the field provided will prompt you to upload a file, or paste a link to embed a file.
+
+You can also drag a file from your computer into the property to upload it.
+
+You can add multiple files into any field at once.
+
+Click on the ••• to the right of uploaded files to Delete, Download, Full screen or View original.
+
+Use the ⋮⋮ to the left of uploaded files to drag and re-order them.
+
+In a Person property, you can tag other members or guests in your workspace.
+
+Just type their names and press enter after each.
+
+To delete anyone tagged, click on them, then click X next to their name.
+
+Values automatically appear for these properties: Created time, Created by, Last edited time, Last edited By.
+
+You can simply type or paste values for URL, Email, Phone and Number properties, just like you would for a Text property.
+
+Editing values for Relation and Rollup properties requires multiple steps.
+
+Property count limit
+To keep databases fast and reliable, each database can have up to 500 properties. If you reach this limit, you won’t be able to add new properties until you remove some.
+
+When you try to add a property beyond this limit, you’ll see an error message and the new property won’t be created.
+
+If you hit the limit, try these steps:
+
+Delete unused properties you no longer need.
+
+Consolidate similar properties (for example, combine multiple “Status” or “Category” properties).
+
+Conditional color
+
+Note: To apply conditional color to database pages, you must have Can edit content access, Can edit access, or Full access to that database. If you can only view or comment on a database, you can see color for database pages but can’t edit any color settings.
+
+To help you visually distinguish your database items from one another, you can assign a color to database pages based on certain conditions. For example, maybe you want all overdue tasks in a task database to be shown in red.
+
+To apply conditional color to a database view:
+
+Select the slider icon at the top of your database view.
+
+Under View settings, select Conditional color.
+
+Select New color setting.
+
+Select the database property you want to color by.
+
+Open the dropdown next to your property name and set a rule for your color setting.
+
+Select a Page background color.
+
+If applicable, your database pages will match the color of the property values associated with them by default. For example, if your priority property has P0 in red and P1 in orange and you’re coloring your database by priority, all P0 pages will be displayed in red and all P1 pages will be displayed in orange. You can change this at any time!
+
+If you're in table view, open the menu next to Apply to and choose whether you’d like to apply the color to the entire row or just the property that your rule applies to.
+
+Select Add another to create additional color conditions for your database view.
+
+How conditional color can be applied
+Conditional color is available on the following views:
+
+Table
+
+Calendar
+
+Timeline
+
+List
+
+Board
+
+Feed
+
+Conditional color can be applied based on the following properties:
+
+Select
+
+Multi-select
+
+Status
+
+Title
+
+Text
+
+Number
+
+Date
+
+Person
+
+Checkbox
+
+Formulas
+
+Relations
+
+Rollups
+
+Conditional color settings are created at the view level. Different database views can have different conditional color settings, and conditional color settings applied to one database view won’t automatically apply to the database’s other views. However, when you duplicate a view, its color settings will also be duplicated.
+
+Conditional color applies at the page level; at this time, you can’t have specific properties colored in a page or card. Color applies to a page’s entire background.
+
+To apply conditional color to a property and not an entire database page, you must be in a table view of a database.
+
+Delete a color setting
+To delete a color setting:
+
+Select the slider icon at the top of your database view.
+
+Under View settings, select Conditional color.
+
+Select 🗑️ next to the setting you want to delete.
+
+Comment in properties
+You can leave comments in database properties, only when you’re in table view or when you have a database page open.
+
+
+Note:
+
+At this time, you can’t comment in name, formula, rollup, button, and unique ID properties.
+
+Properties must already have a value assigned before someone can comment on them.
+
+To comment on a property while in table view:
+
+Hover over a property for a database item.
+
+Select the 💬 that appears.
+
+Enter your comment.
+
+
+Note: While you can comment on a checkbox property, you’ll have to open the database page to do so — there won’t be a way to do this from table view.
+
+To comment on a property while in a database page:
+
+Hover over a property.
+
+Select the 💬 that appears, or select the ⋮⋮ to the left of the property → Comment.
+
+Enter your comment.
+
+Once a comment has been made, you’ll see 💬 next to the property it’s attached to. You can select 💬 to see the comment and add to the conversation.
+
+--DATABASE-TEMPLATES--
+Database templates
+Using database templatesPlay
+In this help doc
+Most databases contain the same types of pages created over and over again. Think of weekly meeting notes, bug reports, or design specs. To make this easy, database templates let you define and replicate certain page structures with one click 🖨
+Jump to FAQs
+Create a database template
+To create a template inside a database, click the dropdown arrow next to New at the top right of your database. Then, select + New template.
+
+New DB template from dropdown
+When editing a new or existing template, you'll see a bar across the top indicating which database it's located in.
+
+Editing DB template
+Whatever you title this page will be the name of the template you use going forward. For instance, you might title this one Bug.
+
+On this page, you can define properties for your template. For example, you can create a template for bug reports that automatically puts P1 in the Priority property and assigns the user Fig to the Product Manager property. You can also add content in the page itself.
+
+Templates can contain any type of content, including images, embeds, and sub-pages. Whatever you choose will show up identically on each page created with the template.
+
+
+Note: If you add a relation property to a template, do not fill it in unless you want every page you create with that template to relate to the same existing page(s).
+
+Use a database template
+Create a new page in your database and choose any of the templates from the gray menu it contains.
+
+You can also click the dropdown menu on the right of the blue New button at the top right of your database. Choose any template you've created to generate that type of page.
+
+Give the page a unique title.
+
+Once you've created a new page with a template, you can make any changes you want to the content that appeared.
+
+Repeating database templates
+Repeating database templates automatically create a copy of a template in your database however often you would like.
+
+hc: repeating database templates
+Create a repeating database template
+To create a repeating database template:
+
+Open the dropdown next to New or + (depending on your screen size) at the top of your database.
+
+Next to the database template you want to repeat, select •••.
+
+Open the dropdown next to Repeat.
+
+You can make your template repeat daily, weekly, monthly, or yearly. Indicate how many weeks, months, or years you want in between repeats, as well as your start date and the time you want your database template to be repeated.
+
+Nesting database templates
+You may want to create a database inside of a recurring database template, with that database having templates of its own. While this is possible, be mindful of the limitations:
+
+You can’t nest a template within a template that recurs daily. You can only nest a template within a template that recurs weekly, monthly, or yearly.
+
+You can only have three levels of nesting per database template.
+
+Edit, duplicate, or delete an existing template
+Open the dropdown next to + or New at the top of your database.
+
+Click ••• next to the template you want to edit and click Edit. Make your changes in the editing view that pops up.
+
+The same ••• menu also lets you duplicate or delete a template.
+
+--DATABASE-SETTINGS--
+Database settings
+In this help doc
+Tailor your database to your needs with lots of customization options to choose from ✨
+
+Note: You can only adjust database settings if you have Can edit access or higher to the database.
+
+Database settings apply to your entire database, not just particular views. To access database settings, open the settings menu at the top of the database.
+
+hc: db settings icon
+You’ll see the following settings under Database settings:
+
+Lock database: When you turn this on, people can still enter data, but they can’t change views or properties.
+
+Edit properties: Search for a property, create a New property, and click into specific properties to edit them. You can adjust settings that are specific to a property, duplicate a property, or delete a property.
+
+Automations: View and edit your database automations.
+
+Sub-items or Sub-tasks: Turn sub-items (or sub-tasks if your database is a Task database) on or off.
+
+Dependencies: Turn dependencies on or off.
+
+Sprints: If your database is a Task database, turn sprints on or off.
+
+Connections: Connect specific apps to your database.
+
+Customize page layout: Set up a custom layout that applies to all pages in your database.
+
+Turn into Tasks or Undo Task database: Turn your database into a Task database or your Task database back into a regular database.
+
+--TASK-DATABASES-AND-SPRINTS--
+Task databases & sprints
+In this help doc
+Help your team stay on track with task databases and sprints 💪
+Task databases and sprints help your team easily manage time-boxed work and stick to a schedule.
+
+Create a task database
+A task database in Notion is a type of database that requires a status, assignee, and due date property to help you track the work that you need to get done.
+
+To create a task database or turn an existing database into a task database:
+
+Open the settings menu at the top of your database.
+
+hc: db settings icon
+Under Database settings, select More settings.
+
+In the menu that appears, select Turn into Tasks.
+
+Pick which properties in your database will correspond with the task status, assignee, and due date. If your database doesn’t already have these properties, you can create them by selecting Create new.
+
+Select Turn into task database.
+
+
+Any tasks assigned to you from that database will appear in My tasks. My tasks is a widget inside Home that helps you track your tasks across all task databases in your workspace in one place. Learn more here →
+
+Turn a task database into a regular database
+If you no longer want a database to be a task database:
+
+Open the settings menu at the top of your database.
+
+Under Database settings, select More settings.
+
+In the menu that appears, select Undo Task database.
+
+Give your task an ID
+ID is a database property that helps you manage projects and organize tasks. Once the property is added, a unique ID will automatically be assigned to every existing database item and every future database item you create.
+
+To add the ID property to your database:
+
+Click the + at the far right side of the database to add a new property.
+
+Select ID.
+
+To add an optional prefix to your IDs, select Add ID prefix. The prefix will be generated automatically, but you can change it anytime by entering your desired prefix in the text box and selecting Update ID Prefix.
+
+ID URLs
+All pages with the ID property can be accessed via a special URL with the ID number. For example, if a page has the ID: TASK-123 you can get to that page at notion.so/TASK-123.
+
+Unique ID URLs will only work if your unique ID has a prefix. To make sure your unique IDs contain a prefix, click on the ID property in your database, select Edit property, and check that the Prefix field is not empty.
+
+
+Note: Unique ID numbers always start at 1 and are assigned to every page, including deleted pages. ID numbers will never change.
+
+Create a sprint
+To use Sprints, you must have a Task database in Notion. You can turn any database in Notion into a Task database following these instructions.
+
+Turn regular databases into Task databases so all your tasks appear in Home.
+
+Once you have a Task database, you can add Sprints to your set-up. To do this:
+
+Open the settings menu at the top of your database.
+
+Under Database settings, select More settings.
+
+In the menu that appears, select Sprints.
+
+Select Turn on sprints.
+
+Sprint board and sprints database
+Once you turn on sprints for your database, a few items will be created to help you track them. These will be accessible in your Notion sidebar, alongside the original database you used to set up sprints.
+
+The Sprint board is where you can track all of the tasks belonging to your current and future sprints, using a few different views:
+
+Current Sprint: Shows tasks in the current sprint.
+
+Sprint planning: Shows tasks in the current, next, and last sprint, as well as any tasks not yet assigned to a sprint.
+
+Backlog: Shows tasks not assigned to a sprint.
+
+The Sprints database will give you a general view of your current and future sprints. You can open any sprint's page to view the tasks within. You'll also notice a Timeline view, which gives you a more linear look at your sprints.
+
+
+If you’ve accidentally deleted the Current Sprint view and want to recreate it:
+
+Set up a view in the original task database that you’d like to use as your Current Sprint view.
+
+Select the settings menu at the top right → More settings → Sprints → Manage sprint from this view.
+
+Plan a sprint
+In the Sprint board, go to the Sprint planning view.
+
+Move any unfinished tasks from your current sprint or from the backlog into the next sprint.
+
+Complete a sprint
+To mark a sprint as complete:
+
+In the Sprint board, go to your Current sprint.
+
+Select Complete sprint.
+
+You'll be asked to confirm the dates of your next sprint and what you'd like to do with the incomplete tasks from your current sprint. You can move them to the next sprint, move them to your backlog, or keep them in the current sprint.
+
+Select Complete Sprint.
+
+
+Alternatively, you can seamlessly transition from one sprint to the next by setting sprints to automatically complete. Learn about how to set your sprints to automatically complete and begin below →
+
+When you complete a sprint:
+
+The status of your Current sprint will be changed to Last. Whichever sprint was currently assigned to Last, if there is one, will now be set to Past.
+
+The status of the Next sprint will be changed to Current.
+
+The tasks on the board will reflect the new Current sprint.
+
+The Next sprint will be created if none exists.
+
+Sprint settings
+Customize your sprints to fit your needs. To do this, go to your sprint board and select the settings menu at the top → More settings → Sprints.
+
+Duration: Choose how many weeks (from one to eight) you want each sprint to run for.
+
+Start on: Choose which day of the week you want your sprints to begin on. If you change this in the middle of an active sprint, the current sprint’s dates will change. For example, if your sprints used to run for two weeks starting on Mondays, but you want your sprints to run for two weeks starting on Thursdays, your current sprint will run until two weeks after the upcoming Thursday, so that your next sprint can begin on Thursday as you indicated.
+
+Incomplete tasks: Choose what will happen to any incomplete tasks from your sprints. You can put them in the next sprint, move them to your backlog, or keep them in their original sprint.
+
+Automated sprints: Turn this on if you want sprints to complete automatically before the next one is automatically created and started.
+
+Turn off sprints: Choose this to turn off a sprint. Once you turn sprints off, your sprints database, sprint board, and relations between tasks and sprints will be permanently deleted. If you choose to turn sprints on again, you’ll start with a brand new database, board, and relations.
+
+
+Note:
+
+You can’t adjust the dates in your sprints database because these dates are either populated based on the settings above, or set when you manually complete a sprint.
+
+If you need to break your sprint cadence temporarily, like for the holidays, we suggest turning off automatic sprints and waiting until you’re ready to resume your normal sprint cadence before starting your next sprint.

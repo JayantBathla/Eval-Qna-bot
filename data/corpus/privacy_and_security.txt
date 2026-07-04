@@ -1,0 +1,401 @@
+# Privacy & Security
+
+This document explains Notion's security practices, privacy policies, compliance standards, data residency, security features, and best practices for protecting user accounts and data.
+
+
+--SECURITY PRACTICES--
+Security practices
+In this help doc
+We know you've entrusted us with valuable data, and we take its security very seriously. We've provided a deep dive into our security practices 🔒
+Jump to FAQs
+Data security
+Access monitoring: Notion has enabled logging on all critical systems. Logs include failed/successful logs, application access, administrator changes, and system changes. Logs are ingested by our observability and security incident event management (SIEM) solution for log ingestion and automated logging/alerting capabilities.
+
+Backups enabled: Notion is hosted by AWS and stores customer data using a combination of databases. By default, AWS provides durable infrastructure to store important data and is designed for durability of 99.9% of objects. Automated backups of all customer and system data is enabled, and data is backed up daily at minimum. The backups are encrypted in the same way as live production data, and are monitored and alerted.
+
+Data erasure: Notion customers are Controllers of their data. Each customer is responsible for the information they create, use, store, process and destroy. Notion customers have the ability to request data deletion or self-serve their own deletion, when data is not subject to regulatory or legal retention periodicity requirements. Please refer to our Privacy Policy and Data Processing Addendum for more information.
+
+Encryption at rest: Customer data is encrypted at rest using AES-256. Customer data is encrypted when on Notion’s internal networks, at rest in Cloud storage, database tables, and backups.
+
+Encryption in transit: Data sent in-transit is encrypted using TLS 1.2 or greater.
+
+Physical security: Notion leverages Amazon Web Services (AWS) to host our application, and defers all data center physical security controls to them. Please refer to AWS’s physical security controls here.
+
+Application security
+Responsible disclosure: Notion maintains a bug bounty program. Please refer to our Responsible Disclosure Policy.
+
+Code analysis: Notion security and development teams conduct threat modeling and secure design reviews for new releases and updates. After code completion for significant feature launches, we perform code audits, code reviews, and conduct security scans for our codebase.
+
+Software Development Lifecycle (SDLC): Notion uses a defined SDLC to ensure that code is written securely. During the design phase, security threat modeling and secure design reviews are performed for new releases and updates. After code completion for significant feature launches, we perform code audits, work with vendor companies or drive an internal penetration test, and conduct security scans for our codebase. After launch, we host bug bounties and have a vulnerability management program to address severe security issues.
+
+Credential management: Notion uses a third party Key Management Services (KMS) that automatically manages key generation, access control, secure storage, backup, and rotation of keys. Cryptographic keys are assigned to specific roles based on least privilege access and keys are automatically rotated yearly. Usage of keys is monitored and logged.
+
+Vulnerability & patch management: Notion performs vulnerability scanning and package monitoring on all infrastructure related hosts, and the company product continuously. Externally and internally-facing services are patched on a regular schedule. Any issues that are discovered are triaged and resolved according to the severity within Notion’s environment.
+
+Web Application Firewall (WAF): All public endpoints leverage a managed Web Application Firewall to deter attempts to exploit common vulnerabilities.
+
+Security profile
+Data Access Level: Internal (i.e. Notion employees will only ever access your data for the purposes of troubleshooting problems or recovering content on your behalf.)
+
+Third Party Dependence: Yes - please refer to our list of subprocessors here.
+
+Hosting: Notion is hosted on one Amazon Web Services (AWS), one of the major cloud service providers.
+
+Corporate security
+Employee training: Security training is required during the employee onboarding process, and annually thereafter. Employees also must read and acknowledge Notion’s Code of Conduct and the Security policy. Developer training is also conducted on at least an annual basis.
+
+HR security: Notion performs background checks on employees when they are hired in accordance with local laws and regulations.
+
+Incident response: Notion has an incident management plan which contains steps for preparation, identification, containment, investigation, eradication, recovery, and follow-up/postmortem that is reviewed and tested annually at least.
+
+Internal assessments: Internal security audits are performed at least annually at Notion.
+
+Internal SSO: Multi-factor authentication (MFA) is required for all Notion employees to log into Notion’s identity provider.
+
+Access control
+Data access: Notion internally leverages the principle of Least Privilege for access. Access is granted based on job function, business requirements, and a need to know basis. Access reviews are conducted on a set frequency to ensure continued access to critical systems are still required.
+
+Logging: Notion leverages a SIEM solution for log ingestion and automated logging/alerting capabilities. Logs are ingested from critical systems and alerting rules are utilized to ensure security event alerts are generated where/when necessary.
+
+Password Security: Notion requires MFA to be enabled for any and all systems that provide the option for MFA). When such delegation is not possible, Notion maintains a stringent internal password management policy including complexity, and length.
+
+Infrastructure
+Anti-DDoS: Notion leverages third party applications for DDoS protection.
+
+Data Center: Notion is hosted on AWS, who handles physical security to data centers. Please refer to AWS’s security documentation here.
+
+Infrastructure Security: Notion’s infrastructure is hosted in a fully redundant, secured environment. Notion’s customer data is hosted by AWS. AWS maintains a list of reports, certifications, and third party assessments to ensure best security practices. For more information on AWS compliance, please see here.
+AWS infrastructure is housed in an Amazon controlled data centers throughout the world, and the data centers themselves are secured with a variety of physical controls to prevent unauthorized access. More information on AWS data centers and their security controls can be found here.
+
+Separate Production Environment: Customer data is never stored in non-production environments. Customer accounts are logically separated in our production environment. We have separate development, testing and production environments.
+
+Endpoint security
+Disk Encryption: Employee laptops have disk encryption enabled for protection
+
+Endpoint Detection & Response: All endpoints have detection software installed. Additionally, Notion has implemented multiple security controls to ensure the security of customer data and solutions. These controls ensure we have ongoing visibility of what our end point is doing, that we can detect and react quickly to any tampering or threats as well as, logging and enforcement controls.
+
+Mobile Device Management: Employee devices and their software configuration are managed remotely by members of the IT and security team via MDM software.
+
+Threat Detection: Notion utilizes a third party endpoint protection software for dedicated threat detection. The endpoint software detects intrusions, malware, and malicious activities on endpoints and assists in rapid response to eliminate and mitigate the threats.
+
+Network security
+Firewall: Notion office networks are configured with a network firewall. WAN-accessible network services are not to be hosted within the office environment.
+
+IDS/IPS: Notion utilizes a mix of both network and host-based IDS/IPS type systems part of a broader defense-in-depth approach to securing the organization. This includes monitoring for suspicious activity through a combination of signature-based and anomaly-based detections.
+
+Security Information and Event Management (SIEM): Notion utilizes a SIEM solution for incident and event management. Event notifications are communicated to our security staff in real-time.
+
+Wireless Security: Notion offices use strong encryption for office wireless networks. Notion does not maintain any wireless networks with impacts on customer data or production systems.
+
+Product security features
+Domain Management: Domain refers to the email address domain associated with a Notion account. Domain verification allows workspace owners to claim ownership over a domain, which will unlock domain management settings.
+
+SAML Single Sign-On (SSO): Notion provides Single Sign-On (SSO) functionality for Business and Enterprise customers to access the app through a single authentication source.
+
+SCIM Provisioning and Revoking: Notion workspace with the System for Cross-domain Identity Management (SCIM) API standard.
+
+Audit Log: Notion gives Workspace owners access to detailed information about security and safety-related activity. This can include identifying potential security issues, investigating suspicious behavior, and troubleshooting access.
+
+2FA (MFA): Notion provides 2-step verification to add an extra layer of protection to your Notion account. This feature is available to all plan types and can be set up easily in your account settings.
+
+Manage Permissions: Notion allows owners to control their permission levels to ensure that users are viewing and interacting with your content exactly the way you want them to.
+
+Manage Teamspaces: Workspace owners can get an overview of all teamspaces in the workspace, modify their settings, and access additional management tools.
+
+SIEM and DLP Integrations: Notion can integrate with your DLP or SIEM of choice to detect events.
+
+Compliance
+Notion maintains a comprehensive security and privacy program to provide advanced security features that are designed to protect your data in accordance with various regulatory and industry standards. To obtain Notion's independent audit reports (e.g., SOC 2 Type II report, ISO 27001 certificate), please visit our Trust Center.
+
+SOC 2 Type 2: The SOC 2 Type 2 is an audit report performed by an independent third-party certified by the American Institute of Certified Public Accountants (AICPA) to evaluate a service organization's controls related to the Trust Services Criteria (TSC). The SOC 2 Type 2 report assesses the effectiveness of these controls over a period of time and is intended to provide assurance to customers and stakeholders that the organization has implemented adequate controls to protect their data.
+
+ISO: ISO is an international standard development organization, and Notion has achieved certifications for four ISO standards: ISO 27001, ISO 27701, ISO 27017, and ISO 27018. The standards outline requirements for establishing, implementing, and continuously improving Notion’s Information Security Management System (ISMS) and Privacy Information Management System (PIMS).
+
+HIPAA: The Health Insurance Portability and Accountability Act (HIPAA) is a US federal law that was enacted in 1996 that requires the protection and confidential handling of protected health information (PHI) by covered entities such as healthcare providers, health plans, and healthcare clearinghouses, as well as their business associates. Provided businesses subject to HIPAA leverage the Notion Enterprise-grade security features described in our article here and sign Notion’s Business Associate Agreement they may process PHI within their Notion workspace.
+
+BSI C5 (Cloud Computing Compliance Controls Catalogue): BSI C5 is a security standard developed by the German Federal Office for Information Security. It outlines baseline security controls for cloud service providers. C5 includes additional control requirements relating to data location, service provisioning, place of jurisdiction, existing certifications, information disclosure obligations, and a full-service description.
+
+PCI DSS: The Payment Card Industry (PCI) Data Security Standards (DSS) is a global information security standard designed to prevent fraud through increased control of credit card data. Notion is compliant with PCI-DSS Merchant Level 2 requirements, ensuring secure handling of payment card data in our payment processing operations. However, our PCI-DSS compliance does not apply to Customer Data, and customers are prohibited from inputting or storing payment card information (PCI data) within their Notion workspaces, as explicitly outlined in our Data Processing Addendum.
+
+K-FSI: Notion has successfully completed the Korean Financial Security Institute (K-FSI) Cloud Service Provider (CSP) Security and Safety Evaluation—demonstrating our commitment to meeting key regulatory requirements for cloud services in Korea’s financial sector. Financial institutions can review our K-FSI CSP audit results, which are scoped to SaaS service controls, to support their vendor risk assessments and internal compliance needs.
+
+
+--PRIVACY PRACTICES--
+Privacy practices
+In this help doc
+Privacy is important to us — learn about how we handle privacy at Notion 🗝️
+Notion maintains a comprehensive privacy compliance program and is committed to partnering with its customers and vendors on privacy compliance efforts. This page highlights some of the key aspects of our program.
+
+How we handle your data
+At Notion, our team is dedicated to developing and implementing data privacy processes and safeguards that meet industry standards and best practices. We conduct ongoing training for our teams to ensure that they are up to speed with developments in legislation and essential privacy and security practices.
+
+Every Notion employee and contractor signs up to non-disclosure terms to maintain the confidentiality and security of your data. Notion also holds any vendors that handle personal data to the same data management, security, and privacy practices and standards to which we hold ourselves.
+
+What is Customer Data?
+Notion defines Customer Data as any data that a customer stores in the Notion services. This can include personal information.
+
+Customer data does not include analytics data or Account Information, which we describe below. The terms of the Notion MSA and Notion DPA apply to your Customer Data.
+
+What is Account Information?
+Account information is the information that our customers provide to us so that we can create and administer their customer accounts.
+
+For example, account information includes names, usernames, passwords, phone numbers, email addresses, Workspace metadata, support communications, billing information, and usage information associated with your Notion account.
+
+The terms of the Notion Privacy Policy apply to any personal information included in Account Information.
+
+Who owns and controls Customer Data?
+You own your Customer Data, including any content you submit or upload to the Notion Service.
+
+You control your Customer Data. You determine what content and data will be uploaded to Notion. Once Customer Data is uploaded you manage access to your workspace by allocating user logins to individuals.
+
+You also control the administration of the Customer Data by managing your groups, permissions and the user credentials that are under your control.
+
+How does Notion use my Account Information?
+The Notion Privacy Policy describes in detail how Notion collects and uses your account information.
+
+Who should I contact if I have any questions about Notion’s data protection practices?
+If you have any questions about our privacy practices, please contact us at:
+
+685 Market Street, San Francisco 94105 CA, USA
+
+privacy@makenotion.com
+
+GDPR
+The General Data Protection Regulation (GDPR) is a comprehensive data protection law that governs the collection of and use of personal data of EU residents, and that allows data subjects to exercise control over their data.
+
+As the GDPR is widely considered to be the most stringent global privacy standard, we have mapped our privacy program to the GDPR and other global privacy regulations.
+
+Notion as Processor and Controller
+The GDPR and other data protection legislation have two primary classifications related to the collection and processing of personal data: data controller and data processor.
+
+A data controller determines the means and purposes for processing personal data, while a data processor is a party that processes data on behalf of the data controller.
+
+Where our customer is a data controller or data processor, Notion is the data processor of personal data that our customer and their users upload to the Notion service. We process any such personal data at our customer’s direction and on our customer’s behalf. We conduct this processing in accordance with Notion’s Data Processing Addendum.
+
+Cross Border Transfers - Standard Contractual Clauses
+We understand and adhere to the rules for international transfers of personal data outside of the European Economic Area and UK.
+
+In order for our customers to be confident of Notion’s data transfer processes our Data Processing Addendum incorporates both the EU and UK Standard Contractual Clauses (SCCs). In response to the Schrems II ruling, our DPA lists the technical and organisational measures we employ to ensure appropriate safeguards are in place when we transfer personal data to countries outside of the EEA and UK. 
+
+For more information about our technical security measures, please see our security page.
+
+Transfer Impact Assessment
+Notion understands and appreciates the importance of maintaining transfer impact assessments (TIA) as a supplementary measure and as a critical piece of your privacy compliance program.
+
+To assist our customers in completing these assessments, we maintain Transfer Impact Assessment page that includes all of the information about Notion that you need to complete your TIA.
+
+Subprocessor List
+We work with certain companies and tool systems to provide our services to you. All of these companies have been carefully vetted for best-in-class security and data privacy practices. For more information, please see our list of subprocessors.
+
+Data Governance
+Data governance relates to the policies and procedures that dictate how data is procured and used throughout its life cycle. From creation and collection to processing, distribution, storage and deletion.
+
+Notion’s commitment to data governance is key to keeping our users data secure, private, accurate, and accessible.
+
+Privacy by Design
+At Notion, we believe in privacy by design, which means that privacy considerations are built into every aspect of our products and services from the outset. This includes the development of new products, features, and the selection of vendors.
+
+Notion conducts regular training with our personnel to reinforce the concept that Notion needs to think of user privacy at all stages of the development lifecycle.
+
+Data Export
+Companies generally have a duty to back up their information in multiple places. To help with this Notion offers the option to save any Notion page, database, and non-database page to your computer in various formats. This way our customers can further protect themselves by backing up their information at any time.
+
+Data Import
+Notion’s data import function lets you upload information from external sources and combine it with the data already held in your workspace.
+
+Like most people, you probably have data, documents, and notes scattered across many files and apps. You can centralize your information in one place by moving it all into Notion.
+
+Data Deletion
+The workspace owner controls the workspace’s Customer Data. This includes all of the content submitted by customers and their users. When users leave a workspace, they may have the right to request that their data is deleted by the workspace owner. When customers terminate their subscription they also have the right to request that their data be deleted by Notion.
+
+Notion allows for Account Deletion and Workspace Deletion.
+
+When you delete an account, Notion will:
+
+Delete the account associated with that email address
+
+Delete any private workspace(s) in which you are the only member
+
+Delete any shared workspace(s) in which you are the only admin
+
+Remove you from any shared workspace(s) in which you are a member or one of multiple admins
+
+To delete a workspace, you must be a workspace owner of that workspace. When you delete a workspace, Notion will:
+
+Delete all content in that workspace
+
+Return you to another workspace you belong to, or the sign up page for Notion if you don't belong to any others
+
+To learn more about how to delete your Notion account please see our Delete Your Account page. If you are a Customer and would like to terminate your contract, please see our MSA.
+
+Data Access
+Notion provides an advanced set of access functionality to help customers effectively protect their information. Notion also uses encryption to protect Customer Data from outside access.To learn more about how data access works at Notion please see our Data Access Consent page.
+
+Data Backup
+All Customer Data is stored in the cloud, and we keep per-minute backups of your page content on our server. That said, your data belongs to you, so we've made it easy to create your own backups and keep your information portable. To learn more about this please see Notion’s Back up your Data page.
+
+Agreements
+At Notion we strive to keep all of our agreements up to date with the latest regulations and industry standards. Our Master Subscription Agreement and Data Processing Addendum describe in detail Notion’s data privacy processes, standards, safeguards and our compliance with data protection legislation.
+
+To ensure that our terms track with the GDPR, CCPA and other global privacy standards we continually have our terms assessed by leading privacy experts in multiple jurisdictions.
+
+Policies
+At Notion we want to be as transparent as possible with our customers about how we collect, process, store, and use their personal data. In order to achieve this Notion maintains comprehensive and detailed policies regarding how we handle your personal information. These policies describe in detail how our users can exercise their rights with regard to their data. To learn more about the policies, please click on the links below.
+
+--DATA RESIDENCY FOR NOTION--
+Data residency for Notion
+In this help doc
+Learn about Notion’s data residency offering 🗃️
+Jump to FAQs
+Data residency, along with Notion's security practices, ensures that your data is stored and used only in the ways you require. With this update, eligible workspace owners will be able to choose whether to store their data at rest in their specified data region.
+
+Who can use this feature?
+Enterprise Plan customers who are sales-assisted (in other words, customers who are working with an account team) can migrate their existing data to their selected data region. Contact your account team to set up data residency migration for an existing workspace. If you do not contact your account team and receive confirmation of data residency migration, your workspace will remain hosted in the United States.
+
+Enterprise Plan customers who aren't currently working with an account team can request migrations by contacting team@makenotion.com.
+
+How does data residency work?
+Notion partners with Amazon Web Services to deliver reliable, high-performance data storage through regional data centers.
+
+Data region
+
+Backup region
+
+US-West-2 (Oregon)
+
+US-East-2 (Ohio)
+
+EU-Central-1 (Frankfurt)
+
+EU-West-1 (Ireland)
+
+AP-Northeast-1 (Tokyo)
+
+AP-Northeast-3 (Osaka)
+
+AP-Northeast-2 (Seoul)
+
+AP-Northeast-2 (Seoul)
+
+* Please contact your account team for more information about Notion’s hosting in Japan and Korea.
+
+Data stored in the data region
+The following categories of Customer Data (as defined in Notion's Master Subscription Agreement) will be stored at rest in a data center within the customer’s selected region as of the date that data residency is enabled:
+
+Page content
+
+Files (such as images and documents) uploaded to Notion
+
+Search index of Customer Data
+
+Third-party or bot-generated messages and files that are stored in Notion
+
+Data stored outside the data region
+Unless listed above as data stored in the data region, data may be stored in regions outside of the customer’s data region. Examples:
+
+Account Information (as defined in Notion's Master Subscription Agreement).
+
+Usage Data (as defined in Notion's Master Subscription Agreement).
+
+Data processed by Notion’s subprocessors.
+
+Notion Calendar and Notion Mail, any Notion Calendar and Notion Mail features, and any Beta Services are not covered by data residency.
+
+
+Note: The data residency feature only changes the data at rest storage location for the categories of Customer Data described above stored by Notion in Amazon Web Services — no other aspects of Notion are affected. This commitment does not extend to any non-Notion Services. Notion will continue to store and process all categories of data in the United States and other international locations in accordance with Notion's Privacy Policy and, where applicable, the Data Processing Addendum. For more information on where information is stored and processed via our subprocessors or Notion affiliates, please see our Subprocessors page.
+
+Data migration
+By default, your data will continue to reside in the United States. To migrate your organization's data to a data region, please contact your account team. Once the workspace is migrated, the categories of Customer Data described above will be deleted in the US after 30 days.
+
+Enterprise organizations can specify a default region for newly created workspaces by going to the Organization Console → Data & Compliance → Data Residency. Setting the region to Europe will prevent needing to migrate net new workspaces.
+
+Data migration set region
+
+--REPORT INAPPROPRIATE CONTENT--
+Report inappropriate content
+In this help doc
+To ensure the trust and safety of everyone who interacts with Notion public pages, we prohibit them from containing content that violates our terms of service. Anyone viewing public pages can report inappropriate content 🚨
+Our content and use policy
+Under our terms of service, the following types of content and activities are not allowed on Notion pages:
+
+Illegal activities: You cannot encourage, promote, facilitate or instruct others to break the law.
+
+Graphic and harmful content: You may not use Notion to post, upload, share, store, or otherwise distribute content that is graphically violent or obscene, sexually explicit, promotes self-harm, promotes terrorist activity, promotes misinformation, or otherwise poses a threat to the public.
+
+Child exploitation: You may not use Notion to post, upload, share, or store content that exploits or abuses children, including but not limited to images or depictions of child abuse or sexual abuse, or that present children in a sexual manner.
+
+Harassment, bullying, defamation and threats: You may not use Notion to facilitate abusive, harassing, or bullying behavior.
+
+Hateful content: You may not use Notion to promote, encourage, support or facilitate hate speech, violence, or discrimination based on race, color, sexual orientation, marital status, gender or identity expression, parental status, religion or creed, national origin or ancestry, sex, age, physical or mental disability, veteran status, genetic information, citizenship and/or any other characteristic protected by law.
+
+Organizations or individuals who do any of the above either through their own content or through the distribution of user generated content (whether intentionally distributed or distributed due to the failure to reasonably moderate such content) are prohibited from using Notion.
+
+Intellectual property infringement: You may not use Notion to misappropriate or infringe upon anyone’s intellectual property rights.
+
+Malicious and deceptive practices: You may not use Notion to post, upload, share, or store malicious software, malware, viruses or other harmful code.
+
+You may not use Notion in any way that facilitates "spoofing" or "phishing" or is deceptive, false, misleading or fraudulent, including impersonating other individuals or organizations or otherwise attempting to mislead others as to the identity of the originator of content or a communication.
+
+Personal and confidential information: You may not post, upload, share, or store content, or otherwise use Notion in a manner that is invasive of another's privacy or otherwise violates or compromises another person’s legal rights - such as rights of privacy and publicity, including sharing another’s personally identifiable information, sensitive personal information, or confidential information without the appropriate consent (proof of which may be requested).
+
+Interference with Notion's operations: You may not use Notion to interfere with or otherwise negatively impact any aspect of how we operate or how any third-party products or services that are integrated or connected to Notion operate.
+
+Content subject to additional scrutiny: Our goal is to ensure the availability and reliability of Notion's service. We have determined that content related to certain industries may have higher abuse rates that may jeopardize our availability for a broad range of Notion users.
+
+We reserve the right to provide additional scrutiny on, suspend the use of and/or discontinue access to Notion for individuals and organizations who use the product related to industries like gambling and multi-level marketing.
+
+Our full content & use policy can be found here → 
+
+How to report a page
+While we have systems that help us quickly identify and remove offending content, we also want viewers of Notion pages to have the ability to report content that violates our terms.
+
+Anyone viewing a publicly shared Notion page on the web has the option to report it. Here's how:
+
+Select ••• at the top of the page.
+
+In the dropdown menu, select Report page.
+
+You'll see a pop-up asking you to identify why you're reporting the page. Select Phishing or spam, Inappropriate content, DMCA takedown request, or Other.
+
+Selecting DMCA takedown request will direct you to our DMCA policy page for further instructions.
+
+Provide more context or details about why the page violates Notion’s policy by entering additional information in the text field.
+
+Select Report.
+
+Any page you report will be added to our customer experience team's queue for review. We'll investigate whether the page violates our terms.
+
+Request a DMCA takedown
+In cases where public page content misappropriates or infringes on intellectual property or copyrighted material, users may also request for this content to be taken down by submitting a DMCA notice.
+
+--PROTECT YOURSELF FROM MALVERTISING--
+How to protect yourself from malvertising
+In this help doc
+Malvertising is a cyber threat that puts your data at risk using malicious software. Make sure to download Notion only from trusted sources, and read on to learn how you can stay safe from malvertising 🛡️
+At Notion, we prioritize the safety and trust of our users. As part of this commitment, we share tips on online safety. One key area of focus is combating "Malvertising", a common cyber threat where online ads are used to distribute malicious software.
+
+Malvertising is a method where cybercriminals misuse online advertising platforms to distribute malware. They accomplish this by creating ads that mimic trusted brands, such as Notion, and deceiving users into downloading their malicious software.
+
+How does malvertising affect you?
+If you accidentally download and install malware thinking it's the official Notion app, your device and personal data may be at risk. This could lead to your account being compromised, personal information getting exposed, and potential data loss.
+
+Protect yourself from malvertising
+Download apps from trusted sources: Only download the Notion app from the App Store, Google Play Store, or Notion’s website. Avoid third-party app stores or ad links.
+
+Exercise caution with online ads: Avoid clicking on ads that seem suspicious or overly enticing. It's safer to ignore ads that are unfamiliar or seem unusual.
+
+Keep your software up-to-date: Regularly update your device's operating system and apps. These updates often include security enhancements that guard against known vulnerabilities, which could be exploited by malware.
+
+Use security software: Install trusted security software on your device. Ensure it's always up-to-date and perform regular malware scans.
+
+Stay informed: Keep up-to-date with the latest cyber threats and effective protection strategies. Knowledge is your strongest defense in cybersecurity. There are various ways to keep yourself informed. Here’s a list of some excellent sources.
+
+Remember, if you land on a Notion download page, verify it is notion.com/download. If you encounter any activity that seems suspicious and involves Notion, please report it to us via security@makenotion.com.
+
+Your safety and trust are our top priorities. We continually strive to protect our brand and users from threats. By staying alert and following these steps, you can contribute to this protective effort.
+
+Contents
+How does malvertising affect you?
+Protect yourself from malvertising
+
+

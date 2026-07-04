@@ -1,0 +1,712 @@
+# Sharing & Collaboration
+
+This document explains how to share pages, manage permissions, collaborate with members and guests, control access levels, and use comments, mentions, and real-time collaboration features in Notion.
+
+
+--SHARING-AND-PERMISSION-SETTINGS--
+
+Sharing & permissions
+Sharing & permissions settings
+Sharing & publishingPlay
+In this help doc
+Notion is built for collaboration, so there are many ways to share your work with other people. Our permission levels ensure that your collaborators access your content exactly the way you want them to 📣
+Jump to FAQs
+Select Share at the top of any page to:
+
+Invite someone to the page.
+
+See and change who has access to the page, and what level of permissions they have.
+
+Copy the page’s link to share it with others.
+
+Open the Publish tab to share a page to the web. Learn more here →
+
+Sharing & permissions - share menu
+Share a page with others
+Sometimes you'll want to share a page with only select members of your workspace — like a meeting doc for 1:1s with your manager, or notes for a small project team. To share a page with specific people:
+
+Select Share at the top of any page.
+
+Find and select the names of the members/groups in your workspace that you want to share the page with. You can also invite someone who isn’t in your workspace as a guest by entering their email address.
+
+Open the dropdown next to the names of the people you’re inviting, then select a permission level.
+
+Select Invite.
+
+When you share a page with specific workspace members, the page will appear in the Shared section of your sidebar. Learn more about sidebar sections here →
+
+Share a page with a teamspace
+Teamspaces are dedicated spaces for every team within your organization or company. Each teamspace has its own members and permission levels, which can be customized by its teamspace owners. Learn more about adding members and assigning permissions in teamspaces →
+
+There are two ways to share Notion pages with any teamspace that you’re a member of:
+
+Hover over the name of a teamspace in your sidebar and create a new page inside of that teamspace by clicking the + that appears.
+
+In your sidebar, drag a page into a teamspace.
+
+
+Note: Pages inside a default teamspace are accessible by everyone in your workspace. A default teamspace is a teamspace that everyone in a workspace must be part of by default.
+
+To find out if a given teamspace is a default teamspace:
+
+Select ••• next to the name of a teamspace in your sidebar.
+
+Select Teamspace settings.
+
+In the Members tab, look for Permissions. If you see Default, this means that teamspace is a default teamspace.
+
+Share a page with a guest
+
+Note:
+
+If you’re not able to share a page with a guest, this might be because:
+
+Your workspace has reached its guest limit.
+
+Your workspace or teamspace has prevented guests from being added to the page.
+
+The email domain of the guest you’re trying to share the page with is not an allowed email domain for your workspace.
+
+If you’re on an Enterprise plan and the owner has prevented members from inviting guests to pages, then any people you invite to a page will automatically be added as members. Before you select Invite in the steps above, you can hover over your guest’s name or email for more information on how that person will be added to the page.
+
+Guests are people who aren’t part of your Notion workspace. This could be a contractor or a client you’re working with. Learn more about guests here →
+
+Once you’ve invited someone to your page as a guest, they’ll receive an email with a link to the page. To access your page, your guest will need their own Notion account.
+
+General access
+You can manage general access to your page by selecting Share at the top of a page and configuring General access. Here, you can choose to share your page with:
+
+Only people invited: This means only you and people you invite can access your page.
+
+Everyone at {your workspace}: This means other workspace members can access your page using search or using the link.
+
+Open the dropdown next to Everyone at {your workspace} and toggle on Hide in search to hide this page from search results for any users who haven’t visited the page before or don’t already have the link to the page.
+
+Anyone on the web with link: This means that anyone who has the link to your page can access it, even if they aren’t part of your workspace or aren’t a Notion user. Note that page visitors will need to be logged into Notion if they want to comment on or edit your page.
+
+If you want access to this link to expire, open the dropdown next to Anyone on the web with link. Open the dropdown next to Link expires and select a time or date.
+
+Enterprise workspace owners can disable these public sharing links by going to Settings → Security and toggling on Disable publishing sites, forms and public links.
+
+For each group of people you grant general access to, you can assign an access level.
+
+Sharing & permissions - share with group
+Access levels
+For every person, group, or teamspace you share a page with, you can assign a different permission level. This helps to keep private information private and gives you granular, precise control over your work.
+
+Here are the different permission levels in Notion:
+
+Full access: People with full access to a page can edit any of the content it contains and share the page with anyone they want.
+
+Can edit: Select this level of access for people who should be able to edit the content on the page, but not share the page with others.
+
+Can edit content: This permission level is only found on database pages. People with this level of access can create and edit pages within the database, and edit property values for those pages. However, they will not be able to change the structure of the database and its properties, views, sorts, or filters. Learn more about databases here →
+
+Can create: This permission level is only found on database pages and is available on Business and Enterprise plans. People with this level of access can create new pages within the database, but can’t view or edit existing pages they haven't been individually granted access to. This is useful when you want contributors to submit entries (like IT tickets, task requests, or form responses) without being able to see or modify other people's entries.
+
+Can comment: Select this level of access for people who should only have the ability to comment on a page. They won’t be able to edit or share the content.
+
+Can view: People with this level of access can read the content on the page, but they won’t be able to comment, edit, or share.
+
+There are also different actions that people can take in a workspace depending on their role in the workspace. To learn more, read this article →
+
+Edit access levels
+
+Note: If someone has requested a change in their permissions on a page you own, you’ll be able to see, approve, and reject those requests from your Inbox.
+
+To change someone’s permission level for a specific page:
+
+Select Share at the top of the page.
+
+Open the dropdown next to the name of a person, group, or teamspace with whom the page has been shared.
+
+Select a permission level.
+
+Sharing & permissions - edit permissions
+Stop sharing
+Seeing other people in a page you didn't mean to share? Want to make a page private? There are a few ways you can stop sharing your pages with others:
+
+In your sidebar, drag a page into your Private section so that only you can see it.
+
+Select Share at the top of a page. Then, open the dropdown next to a workspace, group, or individuals who currently have access and select Remove.
+
+Database page-level access
+
+Note: This feature is only available on the Business and Enterprise Plans.
+
+If your database has at least one person property, you’ll be able to assign specific permissions to the people in that person property. For example:
+
+You might have an IT ticket database where you want ticket creators to be able to edit their tickets, but not accidentally make changes to tickets created by others.
+
+You might be a recruiter working with many candidates, but only want hiring managers to see information about their own candidates.
+
+You might be working with a team of contractors who should only be able to view and edit their own tasks in a database.
+
+Permissions you assign through a person property will apply across all views of your database. They’ll also reflect in linked views of the database.
+
+To set permissions for a person property or created by property:
+
+Open a database. This must be the source database and not a linked view of it.
+
+Click Share at the top of the database.
+
+Under Page-level access, select Add a new rule.
+
+Select a person or created by property from your database.
+
+Select an access level.
+
+Select Create rule.
+
+hc: create page level access rule
+If your database contains multiple data sources, each data source can have its own permission rules. You’ll be able to toggle between data sources when you set these permissions in the Share menu.
+
+hc: choose data source for page level access rule
+You can create new permissions for additional person properties in your database by clicking Add a new rule.
+
+
+Note: By default, when a person is mentioned in these properties, they’ll be notified. User groups are not notified by default. To change these settings or learn more about these notifications, see here →
+
+What others see when you set up page-level access
+How others can interact with a database’s content once you’ve assigned page-level access depends on whether they have access to the database or not.
+
+If someone has access to the database
+
+Let’s say that you have Full access to a task database. Your direct report Anna has Can comment access.
+
+Then, you create a page-level access rule that gives people in the assignee person property Can edit access. You assign Task 1 to Anna.
+
+In addition to being able to view and comment on all pages of the database, Anna can now also edit Task 1 as a result of the page-level rule.
+
+If someone doesn’t have access to the database
+
+Let’s say that you have Full access to a task database. Nobody else has any level of access.
+
+Then, you create a page-level access rule that gives people in the assignee person property Can edit access. You assign Task 1 to Anna. If Anna tries to visit your task database, she’ll get an error message. This is because she doesn’t have access to your task database and she only has access to Task 1. There are two ways Anna will be able to view and work on Task 1:
+
+When you assign Anna to a task and grant her access via a page-level rule, Anna will get a notification in Notion telling that she got assigned to Task 1. She can then open the task from her inbox.
+
+Create a linked view of your task database in a page and give Anna access to that page. Anna will be able to access and edit Task 1 in the linked view. Additionally, any other tasks you assign to Anna in that database will be accessible to Anna via the linked view.
+
+To create a linked view of a database:
+
+In a page, type /linked.
+
+In the slash menu, select Linked view of data source.
+
+In the menu that appears, find and select the database you want to link to.
+
+The database you select will show up as a copy of the original, which can be filtered and sorted differently without changing the original.
+
+Because Anna only has access to her tasks via page-level access rules, she won’t be able to create new pages in the database. To allow new page creation, you’ll need to create a form.
+
+
+Note: If you’re noticing that someone is able to take actions that don’t align with the permissions you set for them, note that Notion respects the broadest level of access given to a user. For example, let's say Member A is part of a person property in your database that has Can view permissions to a page. Later on, you give everyone in your workspace Full access to the database. In this case, Member A will also get full access to the database’s pages because they are a member of your workspace.
+
+Make sure anyone whose access you’re restricting through page-level access doesn’t have greater access through another part of the Share menu.
+
+Learn more about access levels here →
+
+Delete a permission rule
+To delete a permission rule for a specific person or created by property:
+
+Select Share at the top of the database.
+
+Open the dropdown menu for an existing rule.
+
+Select Delete permission rule.
+
+Inherited permissions
+When you create a subpage inside of a page, that subpage will take on the permissions of its parent page. To change this, go into a subpage and update the permissions there.
+
+Teamspace owners can set default permissions for content in their teamspace. This will apply to every new page created in the teamspace, and if you want to change them, you’ll have to make changes at the page level.
+
+Permission overrides
+Notion respects the broadest level of access given to a user. For example, let's say you give Member A Can view permissions to a page. Then you give everyone in your workspace Full access, Member A will also get full access because they are a member of your workspace.
+
+Additionally, moving a shared page to the Private section of your sidebar will remove everyone else's access on that page. Note: This override will only apply to the parent page — the permissions granted for any subpages will remain the same.
+
+If a page is set to be accessible to Anyone with link, note that even those that don’t have the direct link may be able to access in certain cases including the following:
+
+The page is mentioned in or linked from another page shared more broadly.
+
+The page uses a two-way relation that links to another page shared more broadly.
+
+The page is nested inside another page that has been shared more broadly.
+
+See who else can access a page
+You can tell who else has access to a page because their profile photos can be seen in the bar at the very top of the page.
+
+An avatar appears faded out if that person is not currently looking at the page.
+
+An avatar appears unfaded if the person is currently on the page.
+
+Hovering over an avatar will show you the person's name, email, and when they were last on the page.
+
+Clicking on an active avatar will jump you to the part of the page where they're reading or typing.
+
+When people are collaborating on the same page at the same time, you'll see their avatars move next to the blocks they are looking at or editing.
+
+Click ••• at the top right of any page and look at the bottom of the menu that pops up. You'll see who last edited the page and when.
+
+Request access
+Request access to a page
+If you open a page that you don’t have access to, you can select No access on the page to send a request. This will notify the page’s creators or editors, who can choose to accept or deny your access request.
+
+Request edit access
+If you have view or comment access to a page and want edit access:
+
+Open the page and select Share.
+
+In the Share tab, you’ll see what level of permissions you currently have. Open the dropdown next to this information.
+
+Select Request edit access.
+
+This request will go to the page creator, who can accept or ignore it. You’ll be notified once your request has been accepted — try refreshing the page if you’re not able to edit it.
+
+Enterprise security settings
+If you’re a workspace owner on an Enterprise Plan, you can control content sharing with additional security settings. Learn more about these features here →
+
+To see these settings, go to Settings in your sidebar, then select Security.
+
+hc: security settings for enterprise
+
+--MANAGE-MEMBERS-AND-GUESTS--
+Manage members & guests
+Adding members, admins & guestsPlay
+In this help doc
+It's easy to work with others in Notion. Add members to collaborate with you in your workspace, or invite guests to view, comment on, or edit specific pages 💌
+Jump to FAQs
+
+Note: If you're on the Enterprise plan, the images in this article might look a little different from what you see in Notion. Thanks for your understanding!
+
+
+Learn more about different types of people in a workspace
+
+Who’s who in a workspace
+
+Who should be a workspace member, and who should be a guest?
+
+Add a member
+
+Note: On paid plans, you'll be charged per member in your workspace. For more information on plans, go here →
+
+With email
+To add a member using their email:
+
+Go to Settings → People or Members (depending on your plan).
+
+Go to the Members tab.
+
+Select Add members and type the email address of the person you want to add. If you don't have invite access, you will instead have the option to request to add a member.
+
+Select whether to add them as a Workspace owner, Membership admin, or Member from the dropdown, then press Invite.
+
+They'll receive an email with a link to sign in and join your workspace.
+
+Using a link
+To add a member via a link:
+
+Go to Settings → People or Members (depending on your plan).
+
+Go to the Members tab.
+
+Select Copy link to copy the secret link to your clipboard, and share with anyone you’d like to invite to work with you.
+
+When an invited user clicks on the secret link, they'll be able to join your workspace automatically as a paid member, without you having to add their email address manually.
+
+If you don’t want to be able to invite people to your workspace with a link, turn off the toggle next to Invite link.
+
+Add members
+With an allowed domain
+If you're using Notion at your company, you can make it easy for anyone to automatically join your workspace as a member when they sign in with their work email. To set this up, workspace owners can:
+
+Go to Settings → Settings.
+
+Under Allowed email domains, enter any email domain that you want to grant access to automatically, like your company's email domain. You can add multiple allowed domains in this field, but you'll only be able to add domains that workspace members' accounts are under.
+
+Now, whenever someone signs into Notion with an email that has one of those domains, they'll see the option to join your workspace during onboarding. If the user joins your workspace, they will become a member of your workspace and you will be billed accordingly.
+
+Change a member's role
+To change a member's role in the workspace:
+
+Go to Settings → People or Members (depending on your plan).
+
+Go to the Members tab.
+
+Select the dropdown for a member’s role, then select Workspace owner, Membership admin, or Member.
+
+hc: change a member's role
+Add a temporary member
+If you work with a Notion Marketplace consultant, you can grant them time-limited access to your workspace as a temporary member. They get member-level access until their expiration date, then lose access automatically. Temporary members don’t use a paid seat.
+
+To add a temporary member:
+
+Go to Settings → People or Members (depending on your plan).
+
+Go to the Members tab.
+
+Select Add members and type the email address of your consultant.
+
+Select Temporary member from the role dropdown.
+
+Set an expiration date (up to one year from today).
+
+Press Invite.
+
+They'll receive an email with a link to join your workspace. Once they accept, they'll appear in your member list with their expiration date shown.
+
+Pending requests
+
+After you send an invite, it will show as pending until the consultant accepts. You can view and manage pending invites in Settings → Members.
+
+Extend or remove access
+
+Admins can update a temporary member's expiration date or remove their access at any time:
+
+Go to Settings → People or Members.
+
+Find the temporary member in the list.
+
+Select ••• next to their name.
+
+Choose Edit expiration date or Remove from workspace.
+
+Add a guest
+
+Learn about the difference between guests and members here →
+
+From a page
+Remember that guests can be added to individual pages, not to an entire workspace. To share a page with a guest:
+
+Go to Share at the top right of the page.
+
+Enter the email address of the guest you want to invite.
+
+Select a level of access for that guest from the dropdown and press Invite.
+
+Select Skip for now to make sure you’re adding them as a guest and not a member.
+
+Your guest will receive an email with a link to the page. If they don't already use Notion, they’ll need to sign up to access your page.
+
+
+Note:
+
+If you’re not able to share a page with a guest, this might be because:
+
+Your workspace has reached its guest limit.
+
+Your workspace or teamspace has prevented guests from being added to the page.
+
+The email domain of the guest you’re trying to share the page with is not an allowed email domain for your workspace.
+
+If you’re on an Enterprise plan and the owner has prevented members from inviting guests to pages, then any people you invite to a page will automatically be added as members. Before you select Invite in the steps above, you can hover over your guest’s name or email for more information on how that person will be added to the page.
+
+From a guest's request
+To make it easier for you to add guests to your workspace, Notion also allows people outside of your workspace to request access to certain pages in your workspace. This feature is available and turned on by default for all plans except Enterprise.
+
+If you’re on a Plus or Business Plan, you can turn this setting off. Unfortunately, Free plans will not be able to turn this feature off. To do this:
+
+Open Settings → Security.
+
+Toggle off Allow page access requests from non-members.
+
+Once the guest submits a request to access a page, a notification will be sent to the inbox of the page’s creator. The page creator can approve the request as well as adjust the level of access for that guest, or they can ignore the request.
+
+
+Note: When you add someone to a page, they can automatically access all of its sub-pages by default. That being said, you can restrict or expand sub-page permissions!
+
+Request to add a guest
+Members of a workspace can request to add guests to it. This feature is available on Enterprise Plans only, and only workspace owners can enable or disable it.
+
+Enable guest addition and guest requests
+To allow members to directly add guests to workspace pages, workspace owners can:
+
+Go to Settings → Security.
+
+In the Members & guests tab, turn on Allow members to invite guests to pages.
+
+To allow members to request adding a guest to workspace pages, workspace owners can:
+
+Go to Settings → Security.
+
+In the Members & guests tab, turn on Allow members to request adding guests.
+
+Once this is turned on, members and workspace admins will have to submit a request before they can invite a guest. Workspace owners are exempt and can continue to invite guests directly.
+
+
+Note:
+
+When Allow members to invite guests to pages is turned off, nobody except workspace owners can invite guests. Members and workspace admins won’t be able to invite guests, and can instead request to add guests if their workspace allows it.
+
+Allow members to request adding guests is a workspace level setting, and will override any teamspace level guest setting. This means if a teamspace allows guests, but the workspace has enabled guest requests, members will have to submit guest invite requests to add guests to pages in the teamspace.
+
+Request to invite a guest
+If you're a workspace owner, you can invite guests directly.
+
+If you're a member:
+
+Navigate to the page you want to invite a guest to. Just like with regular sharing, you must have full access permissions on the page to request to invite a guest.
+
+Select Share and type the name of the guest you want to invite.
+
+Select the role you want the guest to have.
+
+Select Invite.
+
+A notification will be sent to your workspace owner about your request, along with the page, role and email of the guest you requested. You will also receive confirmation that your workspace owner has been notified.
+
+Approve a guest
+Guest invite requests must be approved on a per page, per guest basis. Only workspace owners can view and approve guest requests. Each request will have the email of the guest, the member who requested it, the role that was requested, and the name of the page.
+
+A workspace owner can approve or reject a request to invite a guest directly from the notification they receive, or by going to by going to Settings → Members → Guests and finding the requests at the top. Once a workspace owner responds to a request, the member who submitted will be notified of the decision.
+
+Turn guests into members
+Give any guest the ability to access your entire workspace by turning them into a member. On paid plans, you'll be charged for each additional member. To turn a guest into a member:
+
+Go to Settings → People or Members (depending on your plan) → Guests.
+
+Check the box next to the guests you want to upgrade.
+
+Select Upgrade {#} guest(s) to member.
+
+Once they become a member, you can find them in your member list and change their role.
+
+On non-Enterprise Plans, we’ll also suggest some guests who might benefit from becoming members in your workspace. To see who these guests are, go to Settings → Members → Suggestions. You can select Upgrade to turn someone into a workspace member.
+
+Remove a user
+
+Note: Trying to remove a member from a teamspace? Read this instead!
+
+To remove a member or guest from a workspace, a workspace owner or a membership admin can:
+
+Go to Settings → People or Members (depending on the plan).
+
+Go to the Members tab or the Guests tab.
+
+Depending on the plan and who you’re trying to remove:
+
+Open the dropdown for a member’s role or access level, then select Remove from workspace.
+
+Open the dropdown for a guest’s pages or select ••• next to a guest, then select Remove or Remove from workspace.
+
+
+Note:
+
+When you remove a member from a workspace, that person will instantly lose access to the workspace, and pages from the Private section of their left sidebar will be hidden from view. If you invite that member back to the workspace, their private pages will be unhidden.
+
+If a user has left and rejoined a workspace within the last 30 days, their private pages, shared pages, group membership, and teamspace membership will be restored upon rejoining the workspace.
+
+--COLLBORATE-IN-WORKSPACE--
+Collaborate in a workspace
+In this help doc
+There's no limit on the number of people who can view and edit the same page or database at the same time. Your team can collaborate on shared content no matter where they are, what time it is, or what device they're using 💼
+Jump to FAQs
+Real-time collaboration
+You can see which teammates are working on what because their avatars/profile photos will appear next to any block they clicked on or are editing. Here's how that looks in practice:
+
+Edits, comments, and suggestions made by other people will appear to you in real-time.
+
+You can edit the same block as someone else at the same time. Unlike other document software, content is not locked if someone else is making changes to it. The most recent change will be reflected on the page.
+
+
+Tip: When other people are viewing the same page as you, click on their avatar at the top to jump to wherever they're reading or editing.
+
+Lock pages and databases
+If you have a lot of people in the same workspace, it can be easy for accidental edits and changes to get made to a page or database. You can use Lock page or Lock database to prevent this without fully revoking edit rights from other members of your workspace.
+
+Lock a page
+You can lock a page so that no one can make changes to the page’s content unless they explicitly turn the lock off — including you.
+
+To lock a page:
+
+Click ••• at the top of your page.
+
+Toggle on Lock page. Your page will immediately become read-only for everyone.
+
+Collaborate within a workspace - page lock
+Once a page is locked, you’ll see Locked appear next to the name of your page in the top breadcrumb menu.
+
+Collaborate within a workspace - locked page
+
+Note: Anyone with full or edit access to your page can turn page lock off using the same menu. It's designed to provide one layer of extra protection so people have to be intentional about the changes they make.
+
+Lock views
+For full page databases, you can lock in structure while allowing other members of your workspace to continue editing the actual data.
+
+Click ••• at the top right corner of the page.
+
+Switch on the toggle next to Lock database in the menu that appears.
+
+Immediately, everyone on the page (including you) will only be able to edit the data the database contains, but not views or properties.
+
+Turn Lock database off using the same toggle in the ••• menu.
+
+When a database is locked, you'll see Locked next to its title in the top breadcrumb menu.
+
+Database lock
+Unlock a page or database
+To unlock a page or database:
+
+Select Locked next to the name of your page in the top breadcrumb menu.
+
+Select Unlock for me, which will keep the page locked for everyone else but will allow you to make changes, or select Unlock for everyone.
+
+If you’ve unlocked the page just for yourself, you’ll be able to select Re-lock next to the name of your page in the top breadcrumb menu to quickly lock the page again. If you’ve unlocked the page for everyone, you’ll need to lock the page again by selecting ••• at the top of the page and toggling on Lock page or Lock database.
+
+
+--COMMENT-MENTIONS-AND-REACTIONS--
+Comments, mentions & reactions
+In this help doc
+Use comments and mentions to work with others asynchronously 💬
+Jump to FAQs
+Comments
+
+If you’re looking to manage how page discussions and inline comments look in pages in a database, learn more here →
+
+Top-level page discussions
+If you want to give or get high-level feedback on a page, you can leave a comment at the top of it to start a discussion. To do this:
+
+Hover over the top of any page and click Add comment.
+
+@-mention colleagues to refer to them or bring them into the conversation.
+
+To resolve a comment, hover over it and select ✔️.
+
+To edit or delete a comment, hover over it and select ••• → Edit comment or Delete comment.
+
+To open a previously resolved comment, select 💬 at the top of the page. Filter by Resolved comments, then select ↪️ to re-open.
+
+Comments - page comment
+Inline page comments
+Offer your opinion or ask a question by commenting on specific parts of a page. There are several ways to make a comment in Notion:
+
+Select any text and choose Comment from the menu that pops up.
+
+Click the ⋮⋮ icon that appears to the left of any content block when you hover and choose Comment from the menu that pops up.
+
+Hover over a block and select the 💬 that appears.
+
+Use the shortcut cmd/ctrl + shift + M to make a comment on whatever you have selected or wherever your blinking text cursor is positioned.
+
+If there’s an existing comment or comment thread that you want to respond to, click 💬 to open it and add a comment.
+
+
+Note: You can't comment on multiple blocks at a time. However, you can select text across multiple blocks and leave a comment via the menu that appears.
+
+
+Want to suggest edits on a page? Learn how here →
+
+By default, page comments will appear to the right of the corresponding text. Longer comment threads will be collapsed. You can simply click on these to expand them and see every comment in the thread.
+
+To customize how you want page comments to be displayed in a page:
+
+Select ••• at the top of the page → Customize page.
+
+Select Inline comments.
+
+In the dropdown that appears, select Default to see all page comments in the right side of the page, or Minimal to show comment icons on the right side of the page. You’ll have to click on a comment icon to open and see the comment.
+
+Comments pane
+All comments made in a page can be seen in the comments pane. To open the pane, click 💬 at the top of your page. There will be a red circle beside it if there are any unread comments. From here:
+
+Click on any comment to see where on the page it was made.
+
+Reply to, edit, resolve, or delete comments.
+
+Filter comments based on person or status (whether the comments are open or resolved). To do this, click on the filter icon at the top of the pane.
+
+Comment threads with the most recent reply will appear at the top of the comment pane. Once you’ve opened the comment pane, we won’t re-sort it with new comments so you can keep working from your current view. If you’re working on a page with lots of active discussion, close and re-open the comment pane to see the latest comments.
+
+Comments sidebar
+
+Tip: Re-open any resolved comments from the Updates menu at the top right of your page, or in All Updates under Mentions.
+
+Database comments
+Database page comments
+
+There are a few ways to leave a top-level comment on a database page:
+
+Open the page and add a top-level page comment there.
+
+If the page already has comments, you’ll see 💬 associated with it in your database. Select 💬 to read the existing comments, then add your own. You’ll also be able to do the same from the Suggested for you and Trending widgets in Home.
+
+Comments - DB comment in home
+In a timeline view, you’ll only be able to do this if you’re showing a table next to your timeline. To do this, select >> at the left of your timeline.
+
+hc: show table in timeline view
+In a table or list view, hover over a database page and select ⋮⋮ → Comment to add a comment.
+
+In a gallery or board view, hover over a database page and select ••• → Comment to add a comment.
+
+In any database view except the timeline view, right-click on a database page and in the menu that appears, select Comment. Enter your comment in the window that opens.
+
+Database property comments
+
+You can leave comments directly on database properties when you’re in table view or when you have a database page open. In most cases, you can do this by simply hovering over a property and selecting 💬. Learn more about commenting on database properties here →
+
+Mentions
+Mention a person or group
+When you want to get other people in your workspace to look at something, you can mention them anywhere inside a page, database, comment, or discussion. There are a few ways to mention others in Notion:
+
+Type @ followed by the person or group's name. A pop up menu will search for them in real-time. Press enter to choose the one you want.
+
+
+Tip: You can hover over an @-mentioned group to get a preview of its members. The preview is limited to 10 members, so if you'd like a complete list:
+
+Go to Settings in your sidebar → Members.
+
+Select Groups at the top and you'll find a list of groups.
+
+Click the dropdown of any group to see a complete list of members.
+
+Mentions - mention person
+To mention someone in a database, either @-mention them in the body of a page inside the database, or add them to a Person property field. They'll receive the same type of notification. This is handy for assigning people things in a tasks database.
+
+Mentions - mention person in DB
+Mention a page
+To reference and add an inline link to another page inside a Notion page, type @ followed by the page's title. You'll see a menu pop up that'll search for that page in real-time. Find the right one and press enter. Now you and others can jump to the linked page directly.
+
+If you change the title of a page, the new title will automatically reflect that change wherever the page is @-mentioned.
+
+
+Tip: Whenever you @-mention a page, a backlink is created automatically! Learn more about backlinks →
+
+Mention a date
+When you type @ followed by a date (or the words today, tomorrow, or yesterday), you'll add an inline timestamp to your page. For example, typing @1/12 automatically adds a timestamp that looks like: January 12, 2021.
+
+Mentions- mention date
+
+Note: The words today, tomorrow, and yesterday turn into their corresponding numbered dates as time passes.
+
+Mention notifications
+When someone mentions you in a workspace, you'll see a red badge appear next to Inbox in your sidebar with the number of notifications waiting for you. To see and manage your mention notifications:
+
+Open Inbox to see all the times you've been mentioned organized chronologically.
+
+Click on any of these mention notifications to go directly to the line, comment, discussion or database you've been mentioned in.
+
+
+Note: If you @-mention someone on a page that they don't have access to (like one of your private pages), they will not be notified.
+
+From your Inbox, you can also directly reply to a comment by clicking Reply. You can also resolve or re-open comments.
+
+Reactions
+Inline reactions
+To add a reaction to text in a page:
+
+Highlight the text you want to react to.
+
+Select 🙂 in the menu that appears.
+
+Choose the emoji you'd like to use as a reaction.
+
+Comment reactions
+Add emoji reactions to a comment to communicate quickly with teammates! Here's how:
+
+Hover your cursor over a comment, or tap the comment if you’re on mobile.
+
+Select 🙂 at the top right of the comment.
+
+Choose the emoji you'd like to use as a reaction.
+

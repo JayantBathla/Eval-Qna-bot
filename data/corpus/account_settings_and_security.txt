@@ -1,0 +1,475 @@
+# Account Settings & Security
+
+This document explains how users can manage login methods, passwords, email addresses, account preferences, passkeys, two-step verification, and account deletion in Notion.
+
+-- LOGIN - LOGOUT --
+Log in & out
+In this help doc
+Here are all the ways you can log into Notion. You can also log out remotely 🔐
+Jump to FAQs
+Ways to log in
+There are a few ways to log into Notion:
+
+Using your email address and a verification code that’s sent to your email address.
+
+Using your email address and password.
+
+Using SAML SSO if you're on a Business or Enterprise Plan.
+
+Using Google or Apple.
+
+Using a passkey.
+
+Manage your email address and password
+Learn about managing your email address and password via your account settings in this article →
+
+Log in with SAML SSO
+If you're on a Business or Enterprise Plan and your workspace owner has enabled it, you can log in with SAML SSO. Learn more here →
+
+Log in with Google
+You can use Continue with Google for a faster login as long as your Notion account email is the same as your Google email.
+
+When you choose Continue with Google to login, you'll be asked for your Google password in a pop-up window. If you have two-step verification enabled for your Google account, you'll need to authenticate with a second device.
+
+Log in with Apple
+You can use Continue with Apple for a faster login as long as your Notion account email is the same as your Apple ID.
+
+When you choose Continue with Apple to login, you'll be asked for your Apple ID password in a pop-up window. If you have two-step verification enabled for your Apple ID, you'll need to authenticate with a second device.
+
+If you're using Continue with Apple for the first time, you'll see two options:
+
+Share My Email: Choose this option if you want to link your Apple ID with an existing Notion account. If you're creating a new Notion account, we'll use the email associated with your Apple ID as your Notion account email.
+
+Hide My Email: Choose this option if you want to hide your email from Notion. A brand new account will be created with a unique email such as dpdcnf87nu@privaterelay.appleid.com, which will only work with Notion.
+
+You won't be able to link Continue with Apple with an existing Notion account if you choose Hide My Email.
+
+You'll still receive Notion emails forwarded to the email associated with your Apple ID.
+
+To stop using Apple with Notion, or to change your email preferences, go to the Apple ID settings on your device.
+
+
+Tip: Continue with Apple allows you to use Face ID or Touch ID to log in to Notion!
+
+Log in with Microsoft
+You can use Continue with Microsoft for a faster login as long as your Notion account email is the same as your Outlook or Microsoft Office account email.
+
+When you choose Continue with Microsoft, you’ll be asked to sign into your Microsoft account in a pop-up window. We may send you a code at your email that you can use to verify your account.
+
+Log in with passkeys
+Passkeys are a secure alternative to passwords. Learn how to create and use passkeys with your Notion account here →
+
+New login alerts
+You may receive an email alert if you log into Notion from a new device. If you recognize the login, you can ignore the email.
+
+If you don't recognize the login, you can select This was not me in the email. This will log out of the device that was used for the new login and direct you to Notion settings, where you can reset your password or enroll in MFA.
+
+The approximate location in the new login alert email is based on the IP address. This is just a best estimate of location and may not reflect the true location of the login.
+
+Log out remotely
+For security purposes, you can remotely log out of any active sessions attributed to your Notion account.
+
+Clicking Log out of all devices will keep your current session active but require you to log back into Notion on all other devices and instances.
+
+To log out of a specific session, locate the device in the table view and click Log out next to it.
+
+hc: log out remotely
+
+-- ACCOUNT SETTINGS --
+Account settings & preferences
+In this help doc
+There are tons of account settings and preferences to adjust in Notion ⚙️
+Jump to FAQs
+Change your profile photo
+To change your profile photo, you'll need to be using Notion for desktop or web and follow these steps:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings. Then select {your name}.
+
+Select your current photo or your initial above Add photo.
+
+Choose the file you want to use from your device and click Open.
+
+Change your name
+To change your preferred name in Notion:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → {your name}.
+
+Under Preferred name, enter the name you want to use.
+
+Change your email address
+Your primary email address is where account notifications are sent by default. You can have up to 5 email addresses on one Notion account.
+
+To change your primary email address:
+
+In the sidebar, select the down arrow next to the workspace na me to go to Settings → {your name}.
+
+Under Account security, click Manage emails.
+
+Click Add email and enter the new email address you'd like to use.
+
+A verification code will be sent to the new address — enter it in Notion to verify it.
+
+Once verified, click the ••• menu next to the new email and select Make primary.
+
+Optionally, remove your old email address by clicking the ••• menu next to it and selecting Remove.
+
+With email aliases, you can now associate multiple email addresses with your Notion account. Any verified alias can be used to log in, receive shares, and be mentioned — all pointing to the same account identity.
+
+If your desired email is already tied to another Notion account:
+
+You'll need to delete that account first before adding the email as an alias. Log into the other account, go to Settings → {your name} → Delete my account, then return to your main account and add the email as an alias.
+
+For Enterprise users:
+
+Whether you can manage your own email aliases depends on your organization's policy. Your admin may have set aliases to: Disabled (not allowed), Only verified domains (only emails matching your company's verified domains), or Enabled (any email). Contact your workspace admin if you're unable to add an alias.
+
+FAQs
+I tried changing my email address but got an error message saying: "A user with this email already exists."
+If you'd like to change your account email to one that’s already tied to another Notion account, you'll need to delete that account first before adding the email as an alias. To do this:
+
+Log into the account tied to your desired email address, then go to Settings → {your name} → Delete my account.
+
+Then return to your main account and add the email as an alias.
+
+Can I have multiple email addresses on my Notion account?
+Yes, you can. See Secondary emails to learn more about using multiple email addresses for your Notion account.
+
+
+If you get an error telling you that your new email is already being used with a different account, you first need to delete the account tied to that email and then try again.
+
+Set, change, or remove your password
+If you want to log into Notion using a permanent password instead of temporary login codes:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → {your name}.
+
+Select Set a password.
+
+Enter a password that meets the security requirements and confirm it. Passwords must be at least eight characters long, with at least three special characters, one letter, and one number.
+
+If you want to change or remove your password:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → {your name}.
+
+Select Change password.
+
+Enter a new password and select Change password, or select Remove password.
+
+
+Note: Never share your password with anyone, even Notion support! If someone's claiming to be Notion support and asking for your password, it's not us.
+
+All passwords are encrypted on our servers, so we don't have access to any password data.
+
+Learn more about logging in and out of Notion in this article →
+
+Customize appearance on desktop
+To customize Notion's appearance on desktop:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → Preferences.
+
+Open the dropdown next to Appearance and select one of the following options:
+
+Use system setting to follow your system appearance setting.
+
+Light to display light mode.
+
+Dark to display dark mode.
+
+You can also turn dark mode on or off anytime with the shortcut cmd/ctrl + shift + L.
+
+Customize appearance on mobile
+To customize Notion's appearance on mobile:
+
+Open the sidebar by tapping the ••• in the top corner.
+
+Tap Settings and scroll to the Appearance section.
+
+Open the dropdown and select one of the following options:
+
+Use system setting to follow your system appearance setting.
+
+Light to display light mode.
+
+Dark to display dark mode.
+
+
+Note: When you select dark mode, it applies to all workspaces you're signed into on your account. If you switch between them, they'll all be dark.
+
+Open links in desktop app
+If you're on web and you want any links to Notion pages to open in your desktop app:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → Preferences.
+
+Toggle on Open links in desktop app.
+
+You'll need to have the desktop app already installed. You’ll also need to go to Notion in your desktop app and ensure that Open links in browser is turned off in your settings.
+
+If Notion links aren't automatically opening in the desktop app
+If links to Notion pages aren't automatically opening in the desktop app, try following these steps:
+
+Open the link in your browser.
+
+Click ••• at the top right of the page. Scroll to the bottom of the menu that appears and click Open in Mac app.
+
+Change your language
+To change your display language:
+
+Go to Settings in your sidebar → Preferences.
+
+Under Language & Time, open the dropdown next to Language.
+
+Select your language.
+
+
+Note: On mobile, your Notion app language will follow the language ranking in your system preferences.
+
+Start your calendar week on Monday
+Calendars in Notion will use Sunday or Monday as the first day of the week, depending on your region. That includes the date picker for reminders and calendar databases. If you prefer, you can change this manually. To do this:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → Preferences.
+
+Under Language & Time, toggle on or off Start week on Monday.
+
+Change your time zone
+To change your time zone:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → Preferences.
+
+Under Language & Time, set your time zone manually or turn on Automatically update time zone.
+
+Desktop app settings
+If you’re using Notion’s desktop app, you can manage settings for the app by going to Settings in your sidebar → Preferences.
+
+Open the dropdown next to On startup to choose Continue where you left off, which will open the tabs you had open right before you last closed the app. Alternatively, you can choose Your default page if you’d like to start with the same page every time.
+
+If you want to use Command Search, which allows you to quickly search in Notion while you’re in another app, turn on Use Command Search. Once this setting is turned on, you can also turn on Show Notion in menu bar so you can get to Notion from the top of your screen, as well as adjust the Keyboard shortcut for Command Search shortcut and Notion AI shortcut.
+
+If you want search to open whenever you create a new tab, toggle on New Tab Search. This allows you to immediately search for and navigate to a specific page when you open a new tab. If this setting is toggled off, new tabs will display the default page specified in the Default page setting.
+
+If you want any links to Notion pages to open in your web browser instead of the desktop app, toggle on Open Notion links in browser. You’ll need to go to Notion in your browser and ensure that Open links in desktop app is turned off in your settings.
+
+If you set up links to open in the desktop app, your browser will open a new tab automatically redirect you to the desktop app every time you click on a link to a Notion page. To have these tabs automatically closed once you’re redirected to the desktop app, toggle on Close redirecting browser tabs.
+
+View history
+If you don’t want your account to be recorded in page analytics, you can opt out altogether or for specific pages.
+
+To opt out of participating in analytics altogether:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → Preferences.
+
+Under Privacy, open the dropdown next to Show my view history and select Don't record.
+
+Learn more about page analytics here →
+
+Profile discoverability
+You can decide if users with your email address can see your name and profile picture when they invite you to a new workspace. To do so:
+
+In the sidebar, select the down arrow next to the workspace name to go to Settings → Preferences.
+
+Under Privacy, find Profile discoverability. Turn this on to make your profile discoverable to people with your email address, or turn it off to hide your profile from people with your email address.
+
+If you turn profile discoverability on, a user will see this when they invite you to a workspace or a page:
+
+HC: Profile discoverability on
+If you turn profile discoverability off, a user will see this when they invite you to a workspace or page:
+
+HC: Profile discoverability off
+
+Note: If you’re already part of the same workspace as the user inviting you, or once you’ve joined the workspace, they’ll be able to see your profile.
+
+-- DELETE YOUR ACCOUNT -- 
+Delete your account
+In this help doc
+We're sad to see you go, but no hard feelings! Here's how to delete your Notion account 🗑
+Jump to FAQs
+What happens when you delete your account
+When you delete your account:
+
+The action is permanent. You might want to export any data that you want to keep after you delete the account.
+
+Any private workspaces in which you were the only member will be deleted.
+
+Any shared workspaces in which you were the only admin will be deleted.
+
+Any deleted workspaces will be deleted for everyone in them. This means all users who were part of a workspace before it was deleted will no longer have access to that workspace or any content inside that workspace.
+
+You’ll be removed from any shared workspaces in which you were a member or one of multiple admins.
+
+You won’t be able to access any content from workspaces that are deleted or that you are removed from — even your private pages.
+
+You’ll see a warning about which of your workspaces will be deleted when you try to delete your account.
+
+Delete your account
+To delete your account:
+
+Go to Settings in your sidebar → {your name}.
+
+Select Delete my account.
+
+A window will pop up to confirm which of your workspaces will be deleted along with your account. To proceed, manually enter your account email. Then, click Permanently delete account and {#} workspaces.
+
+Delete your account - delete account
+
+Note: Deleted something by accident? We may be able to restore your content within 30 days of deletion. Contact us at team@makenotion.com with more details.
+
+-- PASS KEYS --
+Passkeys
+In this help doc
+Learn how to log into Notion using passkeys, a simple and secure alternative to passwords 🔑
+Jump to FAQs
+What are passkeys?
+Passkeys are secure, easy-to-use alternatives to passwords. Instead of remembering your password, you can sign into Notion using the same method you use to unlock your device. Behind the scenes, passkeys use public-key cryptography to create unique security keys that work only with your Notion account.
+
+Passkeys are simpler and more secure than passwords, even with two-step verification enabled. Since passkeys are stored on your device and require biometric authentication like Face ID or Touch ID, they provide better protection against phishing attacks than traditional login credentials.
+
+
+Note: In order to use passkeys, you can’t be in an organization that requires login using an identity provider such as Okta, Microsoft Azure, or Google Workspace.
+
+Set up a passkey
+To set up a passkey on web or desktop:
+
+Go to Settings in your sidebar → {your name}.
+
+Under Account security, select Add passkey.
+
+Choose where you’d like to store your passkey: in iCloud Keychain, Chrome Profile, or Password Manager. You can add up to five passkeys.
+
+hc: add a passkey
+To set up a passkey on mobile:
+
+Go to Settings in your sidebar.
+
+Under My settings, select Add passkey.
+
+Choose where you’d like to store your passkey: in iCloud Keychain, Chrome Profile, or Password Manager. You can add up to five passkeys.
+
+Types of passkeys Notion supports
+Notion supports two kinds of passkeys so you can choose the method that works best for you:
+
+Synced passkeys
+
+Operating systems: Use passkeys stored in your operating system’s credential manager such as Apple’s iCloud Keychain or Google’s Password Manager.
+
+Password manager passkeys: Use passkeys stored in password managers like 1Password or Bitwarden.
+
+Device-bound passkeys
+
+Hardware security keys: Use physical security keys that support the FIDO2 standard, such as YubiKey.
+
+Mobile device passkeys: Use your phone or tablet's built-in authentication methods.
+
+Log in with a passkey
+To log in using a passkey:
+
+In the login page, select Continue with Passkey.
+
+Select the location of your passkey and provide confirmation of the passkey. This will usually be done using a biometric, like Face ID or Touch ID.
+
+hc: log in with passkey
+Remove a passkey
+To remove a passkey on web or desktop:
+
+Go to Settings in your sidebar → {your name}.
+
+Under Account security, select Manage passkeys.
+
+Delete the passkey that you would like to remove.
+
+You can optionally delete the passkey from your device or password manager as well.
+
+To remove a passkey on mobile:
+
+Go to Settings in your sidebar.
+
+Under My settings, select Manage passkeys.
+
+Delete the passkey that you would like to remove.
+
+You can optionally delete the passkey from your device or password manager as well.
+
+
+Learn more
+
+Account settings
+
+Two-step verification
+
+I can’t log in
+
+
+-- TWO STEP VERIFICATION --
+Two-step verification
+In this help doc
+Add an extra layer of account security with a second method of verification, also known as 2FA or MFA 🔐
+Jump to FAQs
+
+In order to use 2-step verification, you must:
+
+Have a password.
+
+Not be in an organization that requires login via identity provider (such as Okta, Microsoft Azure, Google Workspace, etc.).
+
+Two-step verification adds an extra layer of protection to your Notion account.
+
+By enabling two-step verification, you can help keep your Notion account and your organization more secure. This feature is available to all plan types and can be set up easily in your account settings.
+
+Set up two-step verification
+To set up two-step verification:
+
+Go to Settings in your sidebar → {your name}.
+
+Under Account security, select Add verification method next to 2-step verification.
+
+Choose to set up using Code from authenticator or Text me a code.
+
+
+Note: Depending on your region, you may only be able to verify using an authenticator app.
+
+Using authenticator
+If you want to set up two-step verification using an authenticator code:
+
+Scan the QR code from your chosen authenticator app and name the authentication method to help you remember later.
+
+Enter a one-time code from the authenticator to complete setup.
+
+If this is your first added two-step method, make sure to save your backup codes.
+
+Using text
+If you want to set up two-step verification using a code sent to your phone number:
+
+Add a phone number where you can receive text messages.
+
+Enter the code you were sent.
+
+If this is your first added two-step method, make sure to save your backup codes.
+
+Authenticate with your backup code
+To authenticate using your backup code:
+
+Sign into Notion using your email address and password.
+
+When prompted to complete two-step authentication, click Try another method.
+
+Click Use backup code.
+
+Change or remove verification methods
+You can have up to four verification methods, two authenticators and two phone numbers. To change your verification methods:
+
+Go to Settings in your sidebar → {your name}.
+
+Under Account security, select Change verification method next to 2-step verification.
+
+Verify your identity using an active two-step method.
+
+Remove two-step verification
+To remove two-step verification:
+
+Hover and click the ••• next to the active method you want to remove.
+
+Click Delete and confirm your choice.
+
+Add a verification method
+To add another verification method:
+
+Click on Add authenticator or Add phone number.
+
+Follow the instructions above.
